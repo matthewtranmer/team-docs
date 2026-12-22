@@ -1,7 +1,11 @@
 ---
 layout: article
 title: New Features
-markdownpage: true
+nav_title: What's New in Labtrac?
+nav_group: getting-started
+nav_order: 20
+icon: sparkles
+description: The new features in the latest version of Labtrac.
 ---
 
 ## Whats new in Labtrac?

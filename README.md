@@ -6,9 +6,6 @@ Test Run of Documentation Site
 The site is built by GitHub Pages (Jekyll) straight from this repository — there is nothing to install or build.
 
 - **Pages** live in `documentation/` as Markdown files.
-- **The menu** (sidebar, welcome-page cards, previous/next links and search) is driven by
-  [`_data/navigation.yml`](_data/navigation.yml). A new page only appears in the menu and in search
-  once it is listed there.
 - **Section links** use the existing `<a class="offset" name="..."></a>` lines placed just above a heading;
   link to them with `page-name#name`.
 - **Tip / Remember boxes** are blockquotes followed by `{: .alert.alert-info}` on its own line.
@@ -16,6 +13,33 @@ The site is built by GitHub Pages (Jekyll) straight from this repository — the
   otherwise the image is turned into a heading.
 - **Support details** (phone, email, hours) shown in the header, sidebar and footer are set once in
   [`_config.yml`](_config.yml).
+
+### Adding a page to the menu
+
+Set `nav_group` and a numeric `nav_order` in the Markdown file's front matter.
+The group ID must match an entry in [`_data/nav_groups.yml`](_data/nav_groups.yml).
+Pages in a group appear in ascending order. Use gaps such as 10, 20, and 30 so
+you can insert pages between them later. Omit `nav_group` to leave a page out of
+the menu and search.
+
+```yaml
+---
+title: Example Guide
+nav_group: getting-started
+nav_order: 30
+icon: rocket
+description: A short summary for the welcome card and page metadata.
+nav_children:
+  - title: First steps
+    anchor: first-steps
+---
+```
+
+Jekyll supplies the page URL. Use `nav_title` if the menu label should differ
+from the page title. The icon name comes from [`_includes/icon.html`](_includes/icon.html).
+Use `nav_children` for optional sidebar links to anchors in the same page.
+The sidebar, breadcrumbs, welcome cards, previous/next links, and search all
+use this front matter.
 
 ### Theme files
 

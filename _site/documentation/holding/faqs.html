@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Frequently Asked Questions · Labtrac Documentation</title>
+    <meta name="description" content="Guides for setting up and running Labtrac, from first install to day-to-day use.">
+    <meta name="theme-color" content="#252930">
+    <link rel="icon" href="/images/favicon.ico">
+    <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/stylesheets/docs.css">
+    <script>
+      // Apply the saved light/dark choice before the page paints.
+      try { var t = localStorage.getItem('docs-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header" id="top">
+  <div class="header-inner">
+    <button class="icon-button sidebar-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false" data-sidebar-toggle>
+      <svg class="icon icon-menu" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+<span class="visually-hidden">Open menu</span>
+    </button>
+
+    <a class="brand" href="/documentation/">
+      <img class="brand-logo" src="/images/labtrac-logo.png" alt="Labtrac" width="96" height="28">
+      <span class="brand-divider" aria-hidden="true"></span>
+      <span class="brand-title">Documentation</span>
+    </a>
+
+    <div class="site-search" role="search" data-search>
+      <div class="search-field">
+        <label class="visually-hidden" for="site-search-input">Search the documentation</label>
+        <span class="search-icon"><svg class="icon icon-search" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+</span>
+        <input id="site-search-input" class="search-input" type="search" placeholder="Search the docs…"
+               autocomplete="off" spellcheck="false" enterkeyhint="search"
+               role="combobox" aria-expanded="false" aria-controls="site-search-results" aria-autocomplete="list"
+               data-search-index="/search.json">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </div>
+      <div class="search-panel" id="site-search-results" role="listbox" aria-label="Search results" hidden></div>
+    </div>
+
+    <nav class="header-links" aria-label="Labtrac">
+      <a class="header-link header-phone" href="tel:+443333449970"><svg class="icon icon-phone" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+<span>+44 3333 449 970</span></a>
+<a class="header-link" href="https://labtrac.desk365.io/support/sp-home">Support</a>
+<a class="header-link" href="https://www.labtrac.com">labtrac.com</a>
+
+    </nav>
+
+    <button class="icon-button search-toggle" type="button" aria-label="Search" data-search-toggle>
+      <svg class="icon icon-search" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+
+    </button>
+    <button class="icon-button theme-toggle" type="button" aria-label="Switch between light and dark mode" data-theme-toggle>
+      <span class="theme-icon-light"><svg class="icon icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+</span>
+      <span class="theme-icon-dark"><svg class="icon icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+</span>
+    </button>
+  </div>
+</header>
+
+    <div class="site-layout">
+      <aside class="sidebar" id="site-sidebar" aria-label="Documentation menu">
+  <div class="sidebar-inner">
+    <nav class="sidebar-nav">
+      <div class="nav-group">
+        <p class="nav-group-title">Getting started</p>
+        <ul class="nav-list">
+          <li class="nav-item has-children">
+            <div class="nav-row">
+              <a class="nav-link" href="/documentation/getting-started/">
+                <svg class="icon icon-home" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+<span>Welcome</span>
+              </a>
+              <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-sub-1">
+                <svg class="icon icon-chevron-down" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+<span class="visually-hidden">Sections in Welcome</span>
+              </button>
+            </div>
+            <ul class="nav-sub" id="nav-sub-1" hidden>
+              <li><a class="nav-sublink" href="/documentation/getting-started/#labtracsupport">Contacting Support</a></li>
+              <li><a class="nav-sublink" href="/documentation/getting-started/#install">Installing Labtrac</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <div class="nav-row">
+              <a class="nav-link" href="/documentation/getting-started/new-features.html">
+                <svg class="icon icon-sparkles" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="m19 15 .8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>
+<span>What&#39;s New in Labtrac?</span>
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-group-title">title2</p>
+        <ul class="nav-list">
+          <li class="nav-item has-children">
+            <div class="nav-row">
+              <a class="nav-link" href="/documentation/testing-block/test.html">
+                <svg class="icon icon-home" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+<span>title1</span>
+              </a>
+              <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-sub-3">
+                <svg class="icon icon-chevron-down" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+<span class="visually-hidden">Sections in title1</span>
+              </button>
+            </div>
+            <ul class="nav-sub" id="nav-sub-3" hidden>
+              <li><a class="nav-sublink" href="/documentation/testing-block/test.html#labtracsupport">Contacting Support</a></li>
+              <li><a class="nav-sublink" href="/documentation/testing-block/test.html#install">Installing Labtrac</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="sidebar-help">
+      <p class="sidebar-help-title">Need a hand?</p>
+      <a href="mailto:support@labtrac.com"><svg class="icon icon-mail" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+<span>support@labtrac.com</span></a>
+      <a href="tel:+443333449970"><svg class="icon icon-phone" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+<span>+44 3333 449 970</span></a>
+      <p class="sidebar-help-hours"><svg class="icon icon-clock" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+<span><span>Mon-Thu 9:00-17:30</span><span>Fri 9:00-17:00</span></span></p>
+    </div>
+  </div>
+</aside>
+<div class="sidebar-backdrop" data-sidebar-close hidden></div>
+
+      <div class="site-content">
+        <main id="main-content" class="site-main" tabindex="-1">
+          <div class="doc-layout">
+  <div class="doc-column">
+    
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/documentation/">Docs</a></li>
+    <li><span aria-current="page">Frequently Asked Questions</span></li>
+  </ol>
+</nav>
+
+
+    <details class="toc-inline" data-toc-inline hidden>
+      <summary>On this page</summary>
+      <nav aria-label="On this page"><ol class="toc-list" data-toc-list></ol></nav>
+    </details>
+
+    <article class="doc" data-doc>
+      <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+<hr />
+
+<p>Here are some of the questions that our support team are regularly asked.</p>
+
+<p>If you cannot find the answer you are looking for here please contact the <strong>Labtrac Support Team</strong> using;</p>
+
+<p class="anchor-p"><a name="supportfaq"></a></p>
+
+<p><strong>support@labtrac.com</strong></p>
+
+<p>or</p>
+
+<p><strong>+44 3333 449 970</strong></p>
+
+<blockquote class="alert alert-info">
+  <p><strong>Remember</strong></p>
+
+  <p><strong>support@labtrac.com</strong> is the fastest way to get a response from our team as you will be added to our support queue instantly.</p>
+</blockquote>
+
+<hr />
+
+<h4 id="how-do-i-change-the-quantity-on-a-product-or-material-in-a-job">How do I change the quantity on a Product or Material in a job?</h4>
+
+<p>To change the quantity on either a Product or Material within a job simply select the Product/Material line and type the quantity that you require.</p>
+
+<blockquote class="alert alert-info">
+  <p><strong>Remember</strong></p>
+
+  <p><strong>Products</strong> can only have whole numbers as quantities whereas <strong>Materials</strong> can have a decimal place.</p>
+</blockquote>
+<hr />
+
+<h4 id="how-do-i-add-a-discount">How do i add a Discount?</h4>
+
+<p>There are 3 types of <strong>Discount</strong> you use in Labtrac.</p>
+
+<p><strong>Volume Discount</strong></p>
+
+<p><strong>Discount on a job</strong></p>
+
+<p><strong>Settlement Discount</strong></p>
+
+<hr />
+
+<h4 id="how-can-i-automatically-print-of-a-job-ticket">How can i automatically print of a Job Ticket?</h4>
+
+<p>To print a job ticket with every entered job follow these steps:</p>
+
+<ul>
+  <li>
+    <p>Go to <strong>System Settings</strong></p>
+  </li>
+  <li>
+    <p>Then <strong>System Options</strong></p>
+  </li>
+  <li>
+    <p>Untick <strong>Disable Work Ticket Prompt</strong></p>
+  </li>
+</ul>
+
+<p>Now when you launch a job you will have the option to print the ticket.</p>
+
+<p>Go to <a href="system-settings#systemsettings">System Settings</a> for further details.</p>
+
+<hr />
+
+<h4 id="how-do-i-change-an-invoice-once-a-job-is-complete">How do i change an invoice once a job is complete?</h4>
+
+<p>To change an Invoice you need to uncomplete the original job to do this follow these steps:</p>
+
+<ul>
+  <li>
+    <p>Go to the Job you wish to change</p>
+  </li>
+  <li>
+    <p>Select <strong>Reverse Invoice</strong></p>
+  </li>
+  <li>
+    <p>Make the changes you need to make and re-<strong>complete</strong> job</p>
+  </li>
+</ul>
+
+<p>This will then have deleted the old inovice and re-produced a new one.</p>
+
+<blockquote class="alert alert-info">
+  <p><strong>Remember</strong></p>
+
+  <p>A job/invoice that is over 3 months old, been exported, or had a payment allocated against it will not be able to be reversed. If this is the case you will need to produce a <a href="payment-entry#paymententry">Credit Note</a>.</p>
+</blockquote>
+
+<hr />
+
+<h4 id="how-do-i-delete-a-job">How do i delete a Job?</h4>
+
+<p>You can delete any job from the <strong>Live Jobs</strong> screen. Select the job you wish to delete and click <strong>Delete</strong> at the top of your screen.</p>
+
+<blockquote class="alert alert-info">
+  <p><strong>Remember</strong></p>
+
+  <p>The deleted job will always remain in your <strong>Order History</strong> with the status of <strong>Deleted</strong></p>
+</blockquote>
+
+<hr />
+
+<h4 id="how-do-i-delete-a-dentist">How do i delete a Dentist?</h4>
+
+<p>You can delete a dentist from the <strong>Dentist</strong> list. Select the dentist you wish to delete and click <strong>Delete</strong> at the top of your screen.</p>
+
+<blockquote class="alert alert-info">
+  <p><strong>Remember</strong></p>
+
+  <p>A dentist can only be delete if they have paid of their entire account balance.</p>
+</blockquote>
+
+<hr />
+
+<h4 id="how-do-i-re-print-a-document">How do i re-print a document?</h4>
+
+<p>To re-print any document go to the relevant list (<strong>Invoice</strong>, <strong>Deliveries</strong> or <strong>Patient Statements</strong>) and open the document you wish to print. You can then either print the document by selecting the printer icon or export the document as a PDF by clicking the export icon.</p>
+
+<hr />
+
+<h4 id="how-do-i-add-footnotes-to-a-document">How do i add footnotes to a document?</h4>
+
+<p>To add footnotes to any of your documents:</p>
+
+<ul>
+  <li>
+    <p>Go to <strong>System Settings</strong></p>
+  </li>
+  <li>
+    <p>Then <strong>Footnotes</strong></p>
+  </li>
+  <li>
+    <p>Anything added in here will appear at the bottom of the relevant document.</p>
+  </li>
+</ul>
+
+<blockquote class="alert alert-info">
+  <p><strong>Remember</strong></p>
+
+  <p>CTRL and Enter will give you a new line when adding footnotes.</p>
+</blockquote>
+
+<hr />
+
+<h4 id="what-do-i-do-if-data-integrity-check-shows-jobs">What do i do if Data Integrity Check shows jobs?</h4>
+
+<p>I the <strong>Data Integrity Check</strong> is showing jobs while running your End of Month then please call <a href="#supportfaq">Labtrac Support</a> who will help you with this.</p>
+
+<hr />
+
+<h4 id="how-do-i-export-invoices">How do i export Invoices?</h4>
+
+<p>To Export invoices please follow the steps <a href="invoicing-statements#invoiceexport">Here</a>.</p>
+
+<hr />
+
+<h4 id="how-do-i-add-a-payment-or-credit-note">How do i add a Payment or Credit Note?</h4>
+
+<p>To add a <strong>Payment</strong> or <strong>Credit Notes</strong> please follow the steps here <a href="payment-entry#paymententry">Payment Entry</a>.</p>
+
+<hr />
+
+<h4 id="what-do-i-do-if-i-have-unallocated-money">What do i do if i have Unallocated Money?</h4>
+
+<hr />
+
+<h4 id="how-do-i-reverse-a-payment-or-credit-note">How do i Reverse a Payment or Credit Note?</h4>
+
+<p>To reverse a <strong>Payment</strong> or <strong>Credit Note</strong> please follow the steps here <a href="payment-entry#reversepayment">Reverse a Payment</a>.</p>
+
+<hr />
+
+<h4 id="how-do-i-make-my-data-sync-to-labtrac-online">How do i make my data Sync to Labtrac Online?</h4>
+
+<hr />
+
+<h4 id="how-do-i-add-a-new-labtrac-user">How do i add a new Labtrac user?</h4>
+
+<p>To add a new user log in for Labtrac please follow the steps here <a href="system-settings#usermanager">User Manager</a></p>
+
+<hr />
+
+<h4 id="how-do-i-add-a-new-labtrac-online-user">How do i add a new Labtrac Online user?</h4>
+
+<p>To add a new user log in for Labtrac Online please follow the steps here <a href="online">Labtrac Online</a></p>
+
+<hr />
+
+<h4 id="error-message-cannot-find-db-ms-jet-ole">Error Message: Cannot Find DB (MS JET OLE)?</h4>
+
+<p>This error message could indicate an issue within your database. Please contact <a href="#supportfaq"><strong>Labtrac Support</strong></a> who will help you with this issue.</p>
+
+<hr />
+
+
+    </article>
+
+    
+  </div>
+
+  <aside class="doc-toc" aria-label="On this page" data-toc hidden>
+    <div class="doc-toc-inner">
+      <p class="toc-title">On this page</p>
+      <nav><ol class="toc-list" data-toc-list></ol></nav>
+    </div>
+  </aside>
+</div>
+
+        </main>
+        <footer class="site-footer">
+  <p>&copy; 2026 Labtrac Solutions Limited</p>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="https://www.labtrac.com/Home/Contact">Contact us</a>
+    <a href="https://www.labtrac.com/Legal/Privacy">Privacy</a>
+    <a href="https://www.labtrac.com">labtrac.com</a>
+  </nav>
+</footer>
+
+      </div>
+    </div>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" data-back-to-top hidden>
+      <svg class="icon icon-arrow-up" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+
+    </button>
+
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged screenshot" data-lightbox hidden>
+      <button class="icon-button lightbox-close" type="button" aria-label="Close" data-lightbox-close><svg class="icon icon-close" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+</button>
+      <figure class="lightbox-figure">
+        <img alt="" data-lightbox-img>
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+    </div>
+
+    <script src="/javascripts/docs.js" defer></script>
+  </body>
+</html>

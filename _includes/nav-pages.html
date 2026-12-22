@@ -1,0 +1,5 @@
+{%- assign nav_pages = "" | split: "" -%}
+{%- for nav_group in site.data.nav_groups.nav_groups -%}
+  {%- assign nav_group_pages = site.pages | where: "nav_group", nav_group.id | sort: "nav_order", "last" -%}
+  {%- assign nav_pages = nav_pages | concat: nav_group_pages -%}
+{%- endfor -%}

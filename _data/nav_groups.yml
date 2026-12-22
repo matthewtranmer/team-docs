@@ -1,0 +1,8 @@
+# Navigation groups in display order. Pages opt in through nav_group.
+nav_groups:
+  - id: getting-started
+    title: Getting started
+  - id: using-labtrac
+    title: Using Labtrac
+  - id: helptest
+    title: title2
