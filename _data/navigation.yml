@@ -19,13 +19,13 @@
       children:
         - title: Contacting Support
           url: /documentation/getting-started/#labtracsupport
-    #     - title: Installing Labtrac
-    #       url: /documentation/getting-started/#install
+        - title: Installing Labtrac
+          url: /documentation/getting-started/#install
 
-    # - title: What's New in Labtrac?
-    #   url: /documentation/getting-started/new-features.html
-    #   icon: sparkles
-    #   description: The new features in the latest version of Labtrac.
+    - title: What's New in Labtrac?
+      url: /documentation/getting-started/new-features.html
+      icon: sparkles
+      description: The new features in the latest version of Labtrac.
 
     # - title: Setup
     #   url: /documentation/getting-started/setup.html
