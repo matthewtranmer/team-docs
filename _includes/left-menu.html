@@ -9,6 +9,12 @@
             </a>
           </div>
         </li>
+        {%- include nav-pages.html app="shared" %}
+        {%- assign overview_guides = nav_pages | where: "nav_group", "overview" %}
+        {%- for item in overview_guides %}
+        {%- assign overview_control_id = forloop.index | prepend: "overview-" %}
+        {% include nav-article.html item=item control_id=overview_control_id show_icon=true %}
+        {%- endfor %}
       </ul>
 
       <div class="nav-group">
@@ -56,7 +62,8 @@
       </div>
 
       {%- include nav-pages.html app="shared" %}
-      {%- for group in site.data.nav_groups.nav_groups %}
+      {%- assign shared_groups = site.data.nav_groups.nav_groups | where_exp: "group", "group.id != 'overview'" %}
+      {%- for group in shared_groups %}
       {%- assign group_pages = nav_pages | where: "nav_group", group.id %}
       {%- if group_pages.size > 0 %}
       <div class="nav-group">

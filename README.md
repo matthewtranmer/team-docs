@@ -9,9 +9,11 @@ The site is built by GitHub Pages (Jekyll) straight from this repository — the
 - **Application guides** live in `documentation/inbox/`, `documentation/access/`,
   `documentation/enterprise/`, and `documentation/workbench/`. Each folder's
   `index.md` is its landing page.
-- **Developer docs** live in `documentation/developer/`. Shared guides live in
-  `documentation/getting-started/`, and `documentation/holding/` contains
+- **Developer docs** live in `documentation/developer/`. Shared guides can live
+  directly under `documentation/`, and `documentation/holding/` contains
   unlisted material and redirects for moved guides.
+- **The overview welcome** is edited in `documentation/index.md`. Application
+  summaries are in [`_data/doc_sections.yml`](_data/doc_sections.yml).
 - **Section links** use the existing `<a class="offset" name="..."></a>` lines placed just above a heading;
   link to them with `page-name#name`.
 - **Tip / Remember boxes** are blockquotes followed by `{: .alert.alert-info}` on its own line.
@@ -27,6 +29,7 @@ Use a section ID from [`_data/doc_sections.yml`](_data/doc_sections.yml) for
 `app`, or omit it for a shared guide. This file also defines the application
 labels, landing URLs, and display order.
 The group ID must match an entry in [`_data/nav_groups.yml`](_data/nav_groups.yml).
+Use `nav_group: overview` on a shared guide to list it directly below Overview.
 Pages in an application's group appear in ascending order. Use gaps such as 10, 20, and 30 so
 you can insert pages between them later. Omit `nav_group` to leave a page out of
 the menu and search.
@@ -35,7 +38,7 @@ the menu and search.
 ---
 title: Example Guide
 app: enterprise
-nav_group: getting-started
+nav_group: using-labtrac
 nav_order: 30
 icon: rocket
 description: A short summary for the page metadata.
