@@ -1,5 +1,5 @@
 {%- assign crumb_group_id = page.nav_group | default: "" -%}
-{%- assign crumb_group = site.data.nav_groups.nav_groups | where: "id", crumb_group_id | first -%}
+{%- assign crumb_group = site.data.nav_groups | where: "id", crumb_group_id | first -%}
 {%- assign crumb_app_id = page.app | default: "" -%}
 {%- assign crumb_app = site.data.doc_sections | where: "id", crumb_app_id | first -%}
 {%- assign crumb_title = page.nav_title | default: page.title -%}

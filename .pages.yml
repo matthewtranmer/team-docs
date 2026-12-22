@@ -18,6 +18,14 @@ content:
         label: Title
         type: string
         required: true
+      - name: nav_group
+        label: Navigation group
+        type: reference
+        options:
+          collection: nav_groups
+          value: "{id}"
+          label: "{title}"
+          search: title,id
       - name: layout
         type: string
         default: article
@@ -27,3 +35,18 @@ content:
         type: code
         options:
           format: markdown
+          
+  - name: nav_groups
+    label: Navigation groups
+    type: file
+    path: _data/nav_groups.yml
+    list: true
+    fields:
+      - name: id
+        label: Group ID
+        type: string
+        required: true
+      - name: title
+        label: Display title
+        type: string
+        required: true

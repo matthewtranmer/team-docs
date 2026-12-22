@@ -22,7 +22,7 @@
         <ul class="nav-list">
           {%- assign applications = site.data.doc_sections | where: "type", "application" -%}
           {%- for application in applications %}
-          {%- include nav-pages.html app=application.id %}
+          {%- include nav-pages.html app=application.id sidebar_landing_url=application.url %}
           {%- assign app_open = false %}
           {%- if page.app == application.id %}{%- assign app_open = true %}{%- endif %}
           <li class="nav-item{% if page.url == application.url %} is-current{% elsif app_open %} is-section-current{% endif %}">
@@ -50,7 +50,7 @@
       </div>
 
       {%- assign developer_section = site.data.doc_sections | where: "type", "developer" | first %}
-      {%- include nav-pages.html app=developer_section.id %}
+      {%- include nav-pages.html app=developer_section.id sidebar_landing_url=developer_section.url %}
       <div class="nav-group">
         <p class="nav-group-title"><a href="{{ developer_section.url | relative_url }}"{% if page.url == developer_section.url %} aria-current="page"{% endif %}>{{ developer_section.title | escape }}</a></p>
         <ul class="nav-list">
@@ -62,7 +62,7 @@
       </div>
 
       {%- include nav-pages.html app="shared" %}
-      {%- assign shared_groups = site.data.nav_groups.nav_groups | where_exp: "group", "group.id != 'overview'" %}
+      {%- assign shared_groups = site.data.nav_groups | where_exp: "group", "group.id != 'overview'" %}
       {%- for group in shared_groups %}
       {%- assign group_pages = nav_pages | where: "nav_group", group.id %}
       {%- if group_pages.size > 0 %}

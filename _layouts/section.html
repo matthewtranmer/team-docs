@@ -13,7 +13,7 @@ layout: default
   {%- endif %}
 
   {%- include nav-pages.html app=page.app %}
-  {%- for group in site.data.nav_groups.nav_groups %}
+  {%- for group in site.data.nav_groups %}
   {%- assign group_pages = nav_pages | where: "nav_group", group.id %}
   {%- if group_pages.size > 0 %}
   <section class="portal-section" aria-labelledby="topics-{{ group.id }}">

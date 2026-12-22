@@ -10,7 +10,14 @@
   {%- endfor -%}
 {%- endif -%}
 {%- assign nav_pages = "" | split: "" -%}
-{%- for nav_group in site.data.nav_groups.nav_groups -%}
+{%- for nav_group in site.data.nav_groups -%}
   {%- assign nav_group_pages = nav_candidates | where: "nav_group", nav_group.id | sort: "nav_order", "last" -%}
   {%- assign nav_pages = nav_pages | concat: nav_group_pages -%}
 {%- endfor -%}
+{%- if include.sidebar_landing_url -%}
+  {%- assign sidebar_guides = nav_candidates | where_exp: "entry", "entry.url != include.sidebar_landing_url" -%}
+  {%- assign ungrouped_guides = sidebar_guides | where_exp: "entry", "entry.nav_group == nil" -%}
+  {%- assign blank_group_guides = sidebar_guides | where_exp: "entry", "entry.nav_group == empty" -%}
+  {%- assign ungrouped_guides = ungrouped_guides | concat: blank_group_guides | sort: "nav_order", "last" -%}
+  {%- assign nav_pages = nav_pages | concat: ungrouped_guides -%}
+{%- endif -%}

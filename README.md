@@ -28,12 +28,18 @@ Put the Markdown file in the appropriate application or Developer folder.
 Jekyll assigns the section from the folder. Files directly under
 `documentation/` are shared guides. The application labels, landing URLs,
 and display order are in [`_data/doc_sections.yml`](_data/doc_sections.yml).
-Set `nav_group` and a numeric `nav_order` in the Markdown file's front matter.
-The group ID must match an entry in [`_data/nav_groups.yml`](_data/nav_groups.yml).
+Choose **Navigation group** when editing a guide in Pages CMS to list it in
+grouped navigation and search. To add a choice, open **Navigation groups** in
+Pages CMS and save a new row with a unique **Group ID** and a **Display title**.
+Keep the ID stable when renaming a group's display title.
+When editing Markdown directly, set `nav_group` to an ID from
+[`_data/nav_groups.yml`](_data/nav_groups.yml).
 Use `nav_group: overview` on a shared guide to list it directly below Overview.
-Pages in an application's group appear in ascending order. Use gaps such as 10, 20, and 30 so
-you can insert pages between them later. Omit `nav_group` to leave a page out of
-the menu and search.
+Application and Developer guides with no `nav_group` appear at the bottom of
+their section's sidebar list and are omitted from landing-page cards and search.
+Shared guides need a group to appear in the sidebar.
+Use a numeric `nav_order` to sort pages within a group or among ungrouped
+guides. Use gaps such as 10, 20, and 30 so you can insert pages between them later.
 
 ```yaml
 ---
