@@ -18,30 +18,30 @@
       description: How to contact Labtrac Support and get Labtrac installed.
       children:
         - title: Contacting Support
-          url: /documentation/documentation/getting-started/#labtracsupport
-        - title: Installing Labtrac
-          url: /documentation/getting-started/#install
+          url: /documentation/getting-started/#labtracsupport
+    #     - title: Installing Labtrac
+    #       url: /documentation/getting-started/#install
 
-    - title: What's New in Labtrac?
-      url: /documentation/getting-started/new-features.html
-      icon: sparkles
-      description: The new features in the latest version of Labtrac.
+    # - title: What's New in Labtrac?
+    #   url: /documentation/getting-started/new-features.html
+    #   icon: sparkles
+    #   description: The new features in the latest version of Labtrac.
 
-    - title: Setup
-      url: /documentation/getting-started/setup.html
-      icon: rocket
-      description: Getting started — adding your dentists, products, materials and jobs.
-      children:
-        - title: Getting Started
-          url: /documentation/setup.html#gettingstarted
-        - title: Adding Dentists
-          url: /documentation/setup.html#addingdentists
-        - title: Adding Products
-          url: /documentation/setup.html#addingproducts
-        - title: Adding Materials
-          url: /documentation/setup.html#addingmaterials
-        - title: Adding a Job
-          url: /documentation/setup.html#addingjobs
+    # - title: Setup
+    #   url: /documentation/getting-started/setup.html
+    #   icon: rocket
+    #   description: Getting started — adding your dentists, products, materials and jobs.
+    #   children:
+    #     - title: Getting Started
+    #       url: /documentation/setup.html#gettingstarted
+    #     - title: Adding Dentists
+    #       url: /documentation/setup.html#addingdentists
+    #     - title: Adding Products
+    #       url: /documentation/setup.html#addingproducts
+    #     - title: Adding Materials
+    #       url: /documentation/setup.html#addingmaterials
+    #     - title: Adding a Job
+    #       url: /documentation/setup.html#addingjobs
 
 # - group: Using Labtrac
 #   items:
