@@ -12,8 +12,24 @@ content:
     type: collection
     path: documentation
     fields:
-      - { name: title, type: string, required: true }
-      - { name: description, type: text }
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: app
+        label: Application Name (for sidebar grouping)
+        type: select
+        options:
+          values:
+            - { value: inbox, label: Inbox }
+            - { value: enterprise, label: Labtrac Enterprise }
+            - { value: workbench, label: Workbench }
+            - { value: access, label: Labtrac Access }
+            - { value: developer, label: Developer }
+      - name: layout
+        type: string
+        default: article
+        hidden: true 
       - name: body
         label: Article content
         type: code
