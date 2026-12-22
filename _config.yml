@@ -18,8 +18,8 @@ support:
   phone_link: "+443333449970"
   email: support@labtrac.com
   hours:
-    - "Mon–Thu 9:00–17:30"
-    - "Fri 9:00–17:00"
+    - "Mon-Thu 9:00-17:30"
+    - "Fri 9:00-17:00"
   website: https://www.labtrac.com
 
 # Every page in /documentation uses the documentation layout unless it says otherwise.
