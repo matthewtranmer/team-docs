@@ -13,7 +13,7 @@
 - group: Getting started
   items:
     - title: Welcome
-      url: /documentation/
+      url: /documentation/getting-started/
       icon: home
       description: How to contact Labtrac Support and get Labtrac installed.
       children:
