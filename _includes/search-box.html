@@ -1,0 +1,12 @@
+<div class="site-search" role="search" data-search>
+  <div class="search-field">
+    <label class="visually-hidden" for="site-search-input">Search the documentation</label>
+    <span class="search-icon">{% include icon.html name="search" %}</span>
+    <input id="site-search-input" class="search-input" type="search" placeholder="{{ include.placeholder | default: 'Search documentation' | escape }}"
+           autocomplete="off" spellcheck="false" enterkeyhint="search"
+           role="combobox" aria-expanded="false" aria-controls="site-search-results" aria-autocomplete="list"
+           data-search-index="{{ '/search.json' | relative_url }}">
+    <kbd class="search-kbd" aria-hidden="true">/</kbd>
+  </div>
+  <div class="search-panel" id="site-search-results" role="listbox" aria-label="Search results" hidden></div>
+</div>

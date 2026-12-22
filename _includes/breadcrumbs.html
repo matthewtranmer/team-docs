@@ -1,11 +1,18 @@
 {%- assign crumb_group_id = page.nav_group | default: "" -%}
 {%- assign crumb_group = site.data.nav_groups.nav_groups | where: "id", crumb_group_id | first -%}
+{%- assign crumb_app_id = page.app | default: "" -%}
+{%- assign crumb_app = site.data.doc_sections | where: "id", crumb_app_id | first -%}
 {%- assign crumb_title = page.nav_title | default: page.title -%}
 {%- if page.url != "/documentation/" %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <ol>
     <li><a href="{{ '/documentation/' | relative_url }}">Docs</a></li>
-    {%- if crumb_group %}
+    {%- if crumb_app.type == "application" %}
+    <li><a href="{{ '/documentation/#applications' | relative_url }}">Applications</a></li>
+    {%- endif %}
+    {%- if crumb_app and crumb_app.url != page.url %}
+    <li><a href="{{ crumb_app.url | relative_url }}">{{ crumb_app.title | escape }}</a></li>
+    {%- elsif crumb_group %}
     <li><span>{{ crumb_group.title | escape }}</span></li>
     {%- endif %}
     {%- if crumb_title %}

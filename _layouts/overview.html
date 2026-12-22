@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<div class="portal portal-overview">
+  <h1>{{ page.title | escape }}</h1>
+  {% include search-box.html placeholder="Search guides and API docs" %}
+
+  <div class="portal-columns">
+    <section class="portal-section" id="applications" aria-labelledby="applications-title">
+      <h2 id="applications-title">Applications</h2>
+      <div class="topic-cards application-cards">
+        {%- assign applications = site.data.doc_sections | where: "type", "application" %}
+        {%- for application in applications %}
+        {% include topic-card.html item=application %}
+        {%- endfor %}
+      </div>
+    </section>
+    <section class="portal-section" aria-labelledby="developer-title">
+      {%- assign overview_developer = site.data.doc_sections | where: "type", "developer" | first %}
+      <h2 id="developer-title"><a href="{{ overview_developer.url | relative_url }}">{{ overview_developer.title | escape }}</a></h2>
+      <div class="topic-cards developer-cards">
+        {%- include nav-pages.html app=overview_developer.id %}
+        {%- for item in nav_pages %}
+        {% include topic-card.html item=item %}
+        {%- endfor %}
+      </div>
+    </section>
+  </div>
+</div>

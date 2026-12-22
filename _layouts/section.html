@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<div class="portal">
+  {% include breadcrumbs.html %}
+  <h1>{{ page.title | escape }}</h1>
+  {%- if page.description %}
+  <p class="portal-intro">{{ page.description | escape }}</p>
+  {%- endif %}
+  {%- assign landing_content = content | strip %}
+  {%- if landing_content != "" %}
+  <div class="doc portal-prose">{{ content }}</div>
+  {%- endif %}
+
+  {%- include nav-pages.html app=page.app %}
+  {%- for group in site.data.nav_groups.nav_groups %}
+  {%- assign group_pages = nav_pages | where: "nav_group", group.id %}
+  {%- if group_pages.size > 0 %}
+  <section class="portal-section" aria-labelledby="topics-{{ group.id }}">
+    <h2 id="topics-{{ group.id }}">{{ group.title | escape }}</h2>
+    <div class="topic-cards">
+      {%- for item in group_pages %}
+      {% include topic-card.html item=item %}
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
+  {%- endfor %}
+</div>

@@ -1,4 +1,5 @@
-{%- include nav-pages.html -%}
+{%- assign current_section = page.app | default: "shared" -%}
+{%- include nav-pages.html app=current_section -%}
 {%- assign pn_current = nil -%}
 {%- for item in nav_pages -%}
   {%- if item.url == page.url -%}

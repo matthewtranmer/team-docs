@@ -1,34 +1,40 @@
 <aside class="sidebar" id="site-sidebar" aria-label="Documentation menu">
   <div class="sidebar-inner">
-    <nav class="sidebar-nav">
-      {%- include nav-pages.html -%}
-      {%- assign nav_sub_id = 0 -%}
-      {%- for group in site.data.nav_groups.nav_groups -%}
-      {%- assign group_pages = nav_pages | where: "nav_group", group.id -%}
-      {%- if group_pages.size > 0 %}
+    <nav class="sidebar-nav" aria-label="Documentation">
+      <ul class="nav-list">
+        <li class="nav-item{% if page.url == '/documentation/' %} is-current{% endif %}">
+          <div class="nav-row">
+            <a class="nav-link" href="{{ '/documentation/' | relative_url }}"{% if page.url == '/documentation/' %} aria-current="page"{% endif %}>
+              {% include icon.html name="home" %}<span>Overview</span>
+            </a>
+          </div>
+        </li>
+      </ul>
+
       <div class="nav-group">
-        <p class="nav-group-title">{{ group.title | escape }}</p>
+        <p class="nav-group-title">Applications</p>
         <ul class="nav-list">
-          {%- for item in group_pages -%}
-          {%- assign item_title = item.nav_title | default: item.title -%}
-          {%- assign is_current = false -%}
-          {%- if page.url == item.url -%}{%- assign is_current = true -%}{%- endif -%}
-          {%- assign nav_sub_id = nav_sub_id | plus: 1 %}
-          <li class="nav-item{% if is_current %} is-current{% endif %}{% if item.nav_children %} has-children{% endif %}">
+          {%- assign applications = site.data.doc_sections | where: "type", "application" -%}
+          {%- for application in applications %}
+          {%- include nav-pages.html app=application.id %}
+          {%- assign app_open = false %}
+          {%- if page.app == application.id %}{%- assign app_open = true %}{%- endif %}
+          <li class="nav-item{% if page.url == application.url %} is-current{% elsif app_open %} is-section-current{% endif %}">
             <div class="nav-row">
-              <a class="nav-link" href="{{ item.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}>
-                {% include icon.html name=item.icon %}<span>{{ item_title | escape }}</span>
+              <a class="nav-link" href="{{ application.url | relative_url }}"{% if page.url == application.url %} aria-current="page"{% endif %}>
+                {% include icon.html name=application.icon %}<span>{{ application.title | escape }}</span>
               </a>
-              {%- if item.nav_children %}
-              <button class="nav-toggle" type="button" aria-expanded="{{ is_current }}" aria-controls="nav-sub-{{ nav_sub_id }}">
-                {% include icon.html name="chevron-down" %}<span class="visually-hidden">Sections in {{ item_title | escape }}</span>
+              {%- if nav_pages.size > 0 %}
+              <button class="nav-toggle" type="button" aria-expanded="{{ app_open }}" aria-controls="app-{{ application.id }}">
+                {% include icon.html name="chevron-down" %}<span class="visually-hidden">Guides for {{ application.title | escape }}</span>
               </button>
               {%- endif %}
             </div>
-            {%- if item.nav_children %}
-            <ul class="nav-sub" id="nav-sub-{{ nav_sub_id }}"{% unless is_current %} hidden{% endunless %}>
-              {%- for child in item.nav_children %}
-              <li><a class="nav-sublink" href="{{ item.url | relative_url }}#{{ child.anchor | escape }}">{{ child.title | escape }}</a></li>
+            {%- if nav_pages.size > 0 %}
+            <ul class="nav-list nav-branch" id="app-{{ application.id }}"{% unless app_open %} hidden{% endunless %}>
+              {%- for item in nav_pages %}
+              {%- assign app_control_id = application.id | append: "-" | append: forloop.index %}
+              {% include nav-article.html item=item control_id=app_control_id %}
               {%- endfor %}
             </ul>
             {%- endif %}
@@ -36,7 +42,33 @@
           {%- endfor %}
         </ul>
       </div>
-      {%- endif -%}
+
+      {%- assign developer_section = site.data.doc_sections | where: "type", "developer" | first %}
+      {%- include nav-pages.html app=developer_section.id %}
+      <div class="nav-group">
+        <p class="nav-group-title"><a href="{{ developer_section.url | relative_url }}"{% if page.url == developer_section.url %} aria-current="page"{% endif %}>{{ developer_section.title | escape }}</a></p>
+        <ul class="nav-list">
+          {%- for item in nav_pages %}
+          {%- assign developer_control_id = forloop.index | prepend: "developer-" %}
+          {% include nav-article.html item=item control_id=developer_control_id show_icon=true %}
+          {%- endfor %}
+        </ul>
+      </div>
+
+      {%- include nav-pages.html app="shared" %}
+      {%- for group in site.data.nav_groups.nav_groups %}
+      {%- assign group_pages = nav_pages | where: "nav_group", group.id %}
+      {%- if group_pages.size > 0 %}
+      <div class="nav-group">
+        <p class="nav-group-title">{{ group.title | escape }}</p>
+        <ul class="nav-list">
+          {%- for item in group_pages %}
+          {%- assign shared_control_id = group.id | append: "-" | append: forloop.index | prepend: "shared-" %}
+          {% include nav-article.html item=item control_id=shared_control_id show_icon=true %}
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endif %}
       {%- endfor %}
     </nav>
 

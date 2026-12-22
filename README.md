@@ -6,6 +6,12 @@ Test Run of Documentation Site
 The site is built by GitHub Pages (Jekyll) straight from this repository — there is nothing to install or build.
 
 - **Pages** live in `documentation/` as Markdown files.
+- **Application guides** live in `documentation/inbox/`, `documentation/access/`,
+  `documentation/enterprise/`, and `documentation/workbench/`. Each folder's
+  `index.md` is its landing page.
+- **Developer docs** live in `documentation/developer/`. Shared guides live in
+  `documentation/getting-started/`, and `documentation/holding/` contains
+  unlisted material and redirects for moved guides.
 - **Section links** use the existing `<a class="offset" name="..."></a>` lines placed just above a heading;
   link to them with `page-name#name`.
 - **Tip / Remember boxes** are blockquotes followed by `{: .alert.alert-info}` on its own line.
@@ -16,19 +22,23 @@ The site is built by GitHub Pages (Jekyll) straight from this repository — the
 
 ### Adding a page to the menu
 
-Set `nav_group` and a numeric `nav_order` in the Markdown file's front matter.
+Set `app`, `nav_group`, and a numeric `nav_order` in the Markdown file's front matter.
+Use a section ID from [`_data/doc_sections.yml`](_data/doc_sections.yml) for
+`app`, or omit it for a shared guide. This file also defines the application
+labels, landing URLs, and display order.
 The group ID must match an entry in [`_data/nav_groups.yml`](_data/nav_groups.yml).
-Pages in a group appear in ascending order. Use gaps such as 10, 20, and 30 so
+Pages in an application's group appear in ascending order. Use gaps such as 10, 20, and 30 so
 you can insert pages between them later. Omit `nav_group` to leave a page out of
 the menu and search.
 
 ```yaml
 ---
 title: Example Guide
+app: enterprise
 nav_group: getting-started
 nav_order: 30
 icon: rocket
-description: A short summary for the welcome card and page metadata.
+description: A short summary for the page metadata.
 nav_children:
   - title: First steps
     anchor: first-steps
@@ -38,14 +48,17 @@ nav_children:
 Jekyll supplies the page URL. Use `nav_title` if the menu label should differ
 from the page title. The icon name comes from [`_includes/icon.html`](_includes/icon.html).
 Use `nav_children` for optional sidebar links to anchors in the same page.
-The sidebar, breadcrumbs, welcome cards, previous/next links, and search all
-use this front matter.
+The sidebar, breadcrumbs, landing cards, previous/next links, and search all
+use this front matter. Previous/next navigation stays within the application,
+Developer, or shared guides. Search covers all three.
 
 ### Theme files
 
 | File | Purpose |
 | --- | --- |
 | `_layouts/default.html` | Page shell: header, sidebar, footer |
+| `_layouts/overview.html` | Documentation home: search, applications, developer links |
+| `_layouts/section.html` | Application and Developer landing pages |
 | `_layouts/article.html` | Documentation pages: breadcrumbs, "On this page", previous/next |
 | `_includes/` | Header, sidebar, cards, icons and other pieces |
 | `stylesheets/docs.css` | All styling, including dark mode and mobile layout |

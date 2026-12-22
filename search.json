@@ -4,11 +4,19 @@ sitemap: false
 ---
 {%- comment -%}
   Search index for the documentation, used by javascripts/docs.js.
-  It includes every page in the documentation menu.
+  It includes the documentation articles and section landing pages.
 {%- endcomment -%}
 {%- include nav-pages.html -%}
+{%- assign search_pages = nav_pages -%}
+{%- for search_area in site.data.doc_sections -%}
+  {%- assign landing_page = site.pages | where: "url", search_area.url -%}
+  {%- assign search_pages = search_pages | concat: landing_page -%}
+{%- endfor -%}
 [
-{%- for item in nav_pages %}
-{"title":{{ item.nav_title | default: item.title | jsonify }},"url":{{ item.url | relative_url | jsonify }},"html":{{ item.content | markdownify | jsonify }}}{% unless forloop.last %},{% endunless %}
+{%- for item in search_pages %}
+{%- assign search_app_id = item.app | default: "" -%}
+{%- assign search_section = site.data.doc_sections | where: "id", search_app_id | first %}
+{%- assign search_content = item.content | strip | default: item.description -%}
+{"title":{{ item.nav_title | default: item.title | jsonify }},"section":{{ search_section.title | default: "" | jsonify }},"url":{{ item.url | relative_url | jsonify }},"html":{{ search_content | markdownify | jsonify }}}{% unless forloop.last %},{% endunless %}
 {%- endfor %}
 ]

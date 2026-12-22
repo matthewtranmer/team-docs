@@ -1,5 +1,16 @@
+{%- if include.app == "shared" -%}
+  {%- assign nav_candidates = site.pages | where_exp: "entry", "entry.app == nil" -%}
+{%- elsif include.app -%}
+  {%- assign nav_candidates = site.pages | where: "app", include.app -%}
+{%- else -%}
+  {%- assign nav_candidates = site.pages | where_exp: "entry", "entry.app == nil" -%}
+  {%- for nav_section in site.data.doc_sections -%}
+    {%- assign section_pages = site.pages | where: "app", nav_section.id -%}
+    {%- assign nav_candidates = nav_candidates | concat: section_pages -%}
+  {%- endfor -%}
+{%- endif -%}
 {%- assign nav_pages = "" | split: "" -%}
 {%- for nav_group in site.data.nav_groups.nav_groups -%}
-  {%- assign nav_group_pages = site.pages | where: "nav_group", nav_group.id | sort: "nav_order", "last" -%}
+  {%- assign nav_group_pages = nav_candidates | where: "nav_group", nav_group.id | sort: "nav_order", "last" -%}
   {%- assign nav_pages = nav_pages | concat: nav_group_pages -%}
 {%- endfor -%}

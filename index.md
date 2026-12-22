@@ -1,8 +1,8 @@
 ---
 layout: redirect
-redirect: /documentation/getting-started/
+redirect: /documentation/
 ---
-<a href="documentation">Click here to continue</a>
+<a href="{{ '/documentation/' | relative_url }}">Open the documentation</a>
 
 
      

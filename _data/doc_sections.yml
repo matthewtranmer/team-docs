@@ -1,0 +1,25 @@
+- id: inbox
+  title: Inbox
+  type: application
+  url: /documentation/inbox/
+  icon: inbox
+- id: access
+  title: Labtrac Access
+  type: application
+  url: /documentation/access/
+  icon: key
+- id: enterprise
+  title: Labtrac Enterprise
+  type: application
+  url: /documentation/enterprise/
+  icon: layers
+- id: workbench
+  title: Workbench
+  type: application
+  url: /documentation/workbench/
+  icon: flask
+- id: developer
+  title: Developer
+  type: developer
+  url: /documentation/developer/
+  icon: code

@@ -15,7 +15,7 @@ nav_children:
 
 - - - 
 
-This document provides a guide to Labtrac, covering everything from the initial set up to day to day running of the system. We will also try to answer the questions we are asked regularly in <a href="faqs">Frequently Asked Questions</a>.
+This document provides a guide to Labtrac, covering everything from the initial set up to day to day running of the system. We will also try to answer the questions we are asked regularly in <a href="{{ '/documentation/holding/faqs.html' | relative_url }}">Frequently Asked Questions</a>.
 
 {% include section-cards.html %}
 

@@ -339,7 +339,8 @@
       if (!container) return;
       $all('[data-search-skip], script, style, video', container).forEach(function (n) { n.remove(); });
 
-      var current = { page: page.title, url: page.url, title: page.title, anchor: '', parts: [] };
+      var section = page.section || '';
+      var current = { page: page.title, section: section, url: page.url, title: page.title, anchor: '', parts: [] };
       var pendingAnchor = '';
       list.push(current);
 
@@ -355,7 +356,7 @@
           if (/^H[1-6]$/.test(tag)) {
             var title = child.textContent.trim();
             if (!title) continue;
-            current = { page: page.title, url: page.url, title: title, anchor: pendingAnchor || child.id || '', parts: [] };
+            current = { page: page.title, section: section, url: page.url, title: title, anchor: pendingAnchor || child.id || '', parts: [] };
             list.push(current);
             pendingAnchor = '';
             continue;
@@ -375,11 +376,12 @@
       var text = s.parts.join('').replace(/\s+/g, ' ').trim();
       return {
         page: s.page,
+        section: s.section,
         url: s.url + (s.anchor ? '#' + encodeURIComponent(s.anchor) : ''),
         title: s.title,
         text: text,
         titleL: s.title.toLowerCase(),
-        pageL: s.page.toLowerCase(),
+        pageL: [s.section, s.page].join(' ').toLowerCase(),
         textL: text.toLowerCase()
       };
     }).filter(function (s) { return s.text || s.title !== s.page; });
@@ -497,7 +499,8 @@
       return;
     }
     searchPanel.innerHTML = results.map(function (s, i) {
-      var path = s.title !== s.page ? '<span class="search-result-path">' + escapeHtml(s.page) + '</span>' : '';
+      var pathParts = [s.section !== s.page ? s.section : '', s.title !== s.page ? s.page : ''].filter(Boolean);
+      var path = pathParts.length ? '<span class="search-result-path">' + escapeHtml(pathParts.join(' › ')) + '</span>' : '';
       var snippet = snippetFor(s, terms);
       return '<a class="search-result" role="option" aria-selected="false" id="search-result-' + i + '" href="' + escapeHtml(s.url) + '">' +
         path +
