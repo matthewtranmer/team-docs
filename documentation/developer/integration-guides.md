@@ -1,6 +1,5 @@
 ---
 title: Integration Guides
-app: developer
 nav_group: developer-resources
 nav_order: 30
 icon: link

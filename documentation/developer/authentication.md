@@ -1,6 +1,5 @@
 ---
 title: Authentication
-app: developer
 nav_group: developer-resources
 nav_order: 20
 icon: lock

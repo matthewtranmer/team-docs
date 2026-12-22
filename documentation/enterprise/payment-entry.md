@@ -1,7 +1,6 @@
 ---
 layout: article
 title: Payment Entry
-app: enterprise
 nav_group: using-labtrac
 nav_order: 20
 icon: payment

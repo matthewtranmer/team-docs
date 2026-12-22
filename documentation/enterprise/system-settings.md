@@ -1,7 +1,6 @@
 ---
 layout: article
 title: System Settings
-app: enterprise
 nav_group: getting-started
 nav_order: 20
 icon: settings

@@ -11,21 +11,13 @@ content:
     label: Documentation
     type: collection
     path: documentation
+    view:
+      layout: tree
     fields:
       - name: title
         label: Title
         type: string
         required: true
-      - name: app
-        label: Application Name (for sidebar grouping)
-        type: select
-        options:
-          values:
-            - { value: inbox, label: Inbox }
-            - { value: enterprise, label: Labtrac Enterprise }
-            - { value: workbench, label: Workbench }
-            - { value: access, label: Labtrac Access }
-            - { value: developer, label: Developer }
       - name: layout
         type: string
         default: article

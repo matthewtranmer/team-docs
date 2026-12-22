@@ -29,6 +29,28 @@ defaults:
     values:
       layout: article
 
+  # Application and developer sections follow their source directories.
+  - scope:
+      path: documentation/inbox
+    values:
+      app: inbox
+  - scope:
+      path: documentation/enterprise
+    values:
+      app: enterprise
+  - scope:
+      path: documentation/workbench
+    values:
+      app: workbench
+  - scope:
+      path: documentation/access
+    values:
+      app: access
+  - scope:
+      path: documentation/developer
+    values:
+      app: developer
+
 # Files that are not part of the published site.
 exclude:
   - README.md

@@ -1,7 +1,6 @@
 ---
 layout: article
 title: Reports
-app: enterprise
 nav_group: using-labtrac
 nav_order: 30
 icon: chart

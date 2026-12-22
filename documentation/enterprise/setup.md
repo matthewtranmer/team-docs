@@ -2,7 +2,6 @@
 layout: article
 title: Getting Started
 nav_title: Setup
-app: enterprise
 nav_group: getting-started
 nav_order: 10
 icon: rocket

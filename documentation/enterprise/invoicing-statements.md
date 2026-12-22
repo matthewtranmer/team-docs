@@ -1,7 +1,6 @@
 ---
 layout: article
 title: Invoicing and Statements
-app: enterprise
 nav_group: using-labtrac
 nav_order: 10
 icon: invoice

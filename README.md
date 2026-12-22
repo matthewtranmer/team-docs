@@ -24,10 +24,11 @@ The site is built by GitHub Pages (Jekyll) straight from this repository — the
 
 ### Adding a page to the menu
 
-Set `app`, `nav_group`, and a numeric `nav_order` in the Markdown file's front matter.
-Use a section ID from [`_data/doc_sections.yml`](_data/doc_sections.yml) for
-`app`, or omit it for a shared guide. This file also defines the application
-labels, landing URLs, and display order.
+Put the Markdown file in the appropriate application or Developer folder.
+Jekyll assigns the section from the folder. Files directly under
+`documentation/` are shared guides. The application labels, landing URLs,
+and display order are in [`_data/doc_sections.yml`](_data/doc_sections.yml).
+Set `nav_group` and a numeric `nav_order` in the Markdown file's front matter.
 The group ID must match an entry in [`_data/nav_groups.yml`](_data/nav_groups.yml).
 Use `nav_group: overview` on a shared guide to list it directly below Overview.
 Pages in an application's group appear in ascending order. Use gaps such as 10, 20, and 30 so
@@ -37,7 +38,6 @@ the menu and search.
 ```yaml
 ---
 title: Example Guide
-app: enterprise
 nav_group: using-labtrac
 nav_order: 30
 icon: rocket
