@@ -1,0 +1,21 @@
+settings:
+  content:
+    merge: true
+
+media:
+  input: images
+  output: /team-docs/images
+
+content:
+  - name: documentation
+    label: Documentation
+    type: collection
+    path: documentation
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: description, type: text }
+      - name: body
+        label: Article content
+        type: code
+        options:
+          format: markdown

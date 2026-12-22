@@ -38,3 +38,4 @@ exclude:
   - vendor
   - node_modules
   - holding
+  - .pages.yml
