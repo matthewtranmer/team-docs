@@ -1,8 +1,5 @@
 ---
-title: Choosing the right application
-nav_group: overview
-nav_order: 10
-icon: compass
+title: Our Applications
 description: Find the Labtrac application and guides for the work you do.
 ---
 

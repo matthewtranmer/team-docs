@@ -1,6 +1,7 @@
 {%- assign card = include.item -%}
+{%- assign card_icon = include.icon | default: site.data.nav_icons[card.url] -%}
 <a class="topic-card" href="{{ card.url | relative_url }}">
-  {%- if card.icon %}<span class="topic-icon">{% include icon.html name=card.icon %}</span>{% endif %}
+  {%- if card_icon %}<span class="topic-icon">{% include icon.html name=card_icon %}</span>{% endif %}
   <span class="topic-text">
     <span class="topic-title">{{ card.nav_title | default: card.title | escape }}</span>
     {%- if include.show_description and card.description %}

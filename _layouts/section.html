@@ -18,9 +18,9 @@ layout: default
   {%- if group_pages.size > 0 %}
   <section class="portal-section" aria-labelledby="topics-{{ group.id }}">
     <h2 id="topics-{{ group.id }}">{{ group.title | escape }}</h2>
-    <div class="topic-cards">
+    <div class="topic-cards guide-cards">
       {%- for item in group_pages %}
-      {% include topic-card.html item=item %}
+      {% include topic-card.html item=item show_description=true %}
       {%- endfor %}
     </div>
   </section>

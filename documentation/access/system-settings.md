@@ -1,27 +1,9 @@
 ---
 layout: article
 title: System Settings
-nav_group: getting-started
+nav_group: configuration
 nav_order: 20
-icon: settings
 description: Configure defaults and settings for your lab.
-nav_children:
-  - title: Lab Details
-    anchor: labdetails
-  - title: System Options
-    anchor: systemoptions
-  - title: Dentist Defaults
-    anchor: dentist
-  - title: Financial
-    anchor: financial
-  - title: Order Enclosures
-    anchor: orderenclosures
-  - title: Footnotes
-    anchor: footnotes
-  - title: User Manager
-    anchor: usermanager
-  - title: Diary
-    anchor: diary
 ---
 <a class="offset" name="settings"></a>
 # Settings & More

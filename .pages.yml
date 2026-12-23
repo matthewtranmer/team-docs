@@ -18,18 +18,30 @@ content:
         label: Title
         type: string
         required: true
+
+      - name: description
+        label: Description
+        type: string
+        required: true
+
       - name: nav_group
-        label: Navigation group
+        label: Group
         type: reference
         options:
           collection: nav_groups
           value: "{id}"
           label: "{title}"
           search: title,id
+
+      - name: nav_order
+        label: Group display priority
+        type: number
+
       - name: layout
         type: string
         default: article
         hidden: true 
+
       - name: body
         label: Article content
         type: code

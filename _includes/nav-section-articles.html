@@ -1,0 +1,11 @@
+{%- assign previous_group_id = nil -%}
+{%- for item in nav_pages %}
+  {%- assign group_id = item.nav_group | default: nil %}
+  {%- if group_id and group_id != previous_group_id %}
+    {%- assign group = site.data.nav_groups | where: "id", group_id | first %}
+    <li class="nav-group-title">{{ group.title | escape }}</li>
+  {%- endif %}
+  {%- assign previous_group_id = group_id %}
+  {%- assign article_control_id = include.section_id | append: "-" | append: forloop.index %}
+  {% include nav-article.html item=item control_id=article_control_id %}
+{%- endfor %}

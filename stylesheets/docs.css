@@ -573,6 +573,14 @@ a:hover {
   list-style: none;
 }
 
+.nav-list > .nav-group-title {
+  padding-inline-start: 0;
+}
+
+.nav-list > .nav-group-title:not(:first-child) {
+  margin-top: 12px;
+}
+
 .nav-row {
   display: flex;
   align-items: center;
@@ -1414,6 +1422,18 @@ html:not(.js) .nav-toggle {
   grid-row: 2;
 }
 
+.portal .guide-cards .topic-card {
+  align-items: flex-start;
+}
+
+.guide-cards .topic-card > .icon:last-child {
+  align-self: flex-start;
+}
+
+.guide-cards .topic-text {
+  gap: 5px;
+}
+
 .portal .developer-cards {
   display: block;
   padding-inline: 14px;
@@ -1443,7 +1463,7 @@ html:not(.js) .nav-toggle {
   text-decoration: underline;
 }
 
-.portal .developer-cards .topic-icon {
+.developer-cards .topic-icon {
   flex-basis: 32px;
   height: 32px;
   background: transparent;

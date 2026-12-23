@@ -9,11 +9,12 @@
             </a>
           </div>
         </li>
-        {%- include nav-pages.html app="shared" %}
+        {%- include nav-pages.html app="shared" landing_url="/documentation/" %}
         {%- assign overview_guides = nav_pages | where: "nav_group", "overview" %}
+        {%- assign overview_guides = ungrouped_guides | concat: overview_guides %}
         {%- for item in overview_guides %}
         {%- assign overview_control_id = forloop.index | prepend: "overview-" %}
-        {% include nav-article.html item=item control_id=overview_control_id show_icon=true %}
+        {% include nav-article.html item=item control_id=overview_control_id %}
         {%- endfor %}
       </ul>
 
@@ -22,7 +23,7 @@
         <ul class="nav-list">
           {%- assign applications = site.data.doc_sections | where: "type", "application" -%}
           {%- for application in applications %}
-          {%- include nav-pages.html app=application.id sidebar_landing_url=application.url %}
+          {%- include nav-pages.html app=application.id landing_url=application.url %}
           {%- assign app_open = false %}
           {%- if page.app == application.id %}{%- assign app_open = true %}{%- endif %}
           <li class="nav-item{% if page.url == application.url %} is-current{% elsif app_open %} is-section-current{% endif %}">
@@ -38,10 +39,7 @@
             </div>
             {%- if nav_pages.size > 0 %}
             <ul class="nav-list nav-branch" id="app-{{ application.id }}"{% unless app_open %} hidden{% endunless %}>
-              {%- for item in nav_pages %}
-              {%- assign app_control_id = application.id | append: "-" | append: forloop.index %}
-              {% include nav-article.html item=item control_id=app_control_id %}
-              {%- endfor %}
+              {% include nav-section-articles.html section_id=application.id %}
             </ul>
             {%- endif %}
           </li>
@@ -50,14 +48,11 @@
       </div>
 
       {%- assign developer_section = site.data.doc_sections | where: "type", "developer" | first %}
-      {%- include nav-pages.html app=developer_section.id sidebar_landing_url=developer_section.url %}
+      {%- include nav-pages.html app=developer_section.id landing_url=developer_section.url %}
       <div class="nav-group">
         <p class="nav-group-title"><a href="{{ developer_section.url | relative_url }}"{% if page.url == developer_section.url %} aria-current="page"{% endif %}>{{ developer_section.title | escape }}</a></p>
         <ul class="nav-list">
-          {%- for item in nav_pages %}
-          {%- assign developer_control_id = forloop.index | prepend: "developer-" %}
-          {% include nav-article.html item=item control_id=developer_control_id show_icon=true %}
-          {%- endfor %}
+          {% include nav-section-articles.html section_id=developer_section.id %}
         </ul>
       </div>
 
@@ -71,7 +66,7 @@
         <ul class="nav-list">
           {%- for item in group_pages %}
           {%- assign shared_control_id = group.id | append: "-" | append: forloop.index | prepend: "shared-" %}
-          {% include nav-article.html item=item control_id=shared_control_id show_icon=true %}
+          {% include nav-article.html item=item control_id=shared_control_id %}
           {%- endfor %}
         </ul>
       </div>

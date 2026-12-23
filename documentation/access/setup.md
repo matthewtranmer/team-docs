@@ -2,21 +2,9 @@
 layout: article
 title: Getting Started
 nav_title: Setup
-nav_group: getting-started
+nav_group: configuration
 nav_order: 10
-icon: rocket
 description: Add dentists, products, materials and jobs.
-nav_children:
-  - title: Getting Started
-    anchor: gettingstarted
-  - title: Adding Dentists
-    anchor: addingdentists
-  - title: Adding Products
-    anchor: addingproducts
-  - title: Adding Materials
-    anchor: addingmaterials
-  - title: Adding a Job
-    anchor: addingjobs
 ---
 <a class="offset" name="gettingstarted"></a>
 # Getting Started

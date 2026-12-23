@@ -1,11 +1,12 @@
 {%- assign article = include.item -%}
 {%- assign article_title = article.nav_title | default: article.title -%}
+{%- assign article_icon = site.data.nav_icons[article.url] -%}
 {%- assign is_current_article = false -%}
 {%- if page.url == article.url -%}{%- assign is_current_article = true -%}{%- endif -%}
 <li class="nav-item{% if is_current_article %} is-current{% endif %}">
   <div class="nav-row">
     <a class="nav-link" href="{{ article.url | relative_url }}"{% if is_current_article %} aria-current="page"{% endif %}>
-      {%- if include.show_icon and article.icon %}{% include icon.html name=article.icon %}{% endif -%}
+      {%- if article_icon %}{% include icon.html name=article_icon %}{% endif %}
       <span>{{ article_title | escape }}</span>
     </a>
     {%- if article.nav_children.size > 0 %}

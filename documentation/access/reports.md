@@ -1,9 +1,8 @@
 ---
 layout: article
 title: Reports
-nav_group: using-labtrac
+nav_group: general-admin-tasks
 nav_order: 30
-icon: chart
 description: Find the right report in the Reports Package.
 ---
 

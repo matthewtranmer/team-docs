@@ -1,8 +1,5 @@
 ---
 title: API Reference
-nav_group: developer-resources
-nav_order: 10
-icon: code
 ---
 
 # API Reference

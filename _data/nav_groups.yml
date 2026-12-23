@@ -1,9 +1,6 @@
 # Navigation groups in display order. Pages opt in through nav_group.
-- id: overview
-  title: Overview
-- id: using-labtrac
-  title: Day-to-day tasks
-- id: developer-resources
-  title: Developer resources
-- id: getting-started
-  title: getting-started-test
+- id: configuration
+  title: Configuration
+- id: general-admin-tasks
+  title: General admin tasks
+

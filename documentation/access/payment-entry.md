@@ -1,15 +1,10 @@
 ---
 layout: article
 title: Payment Entry
-nav_group: using-labtrac
+nav_group: general-admin-tasks
 nav_order: 20
-icon: payment
 description: Enter and reverse payments and credit notes.
-nav_children:
-  - title: Entering a Payment
-    anchor: paymententry
-  - title: Reversing a Payment
-    anchor: reversepayment
+
 ---
 # Payment Entry
 

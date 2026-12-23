@@ -15,7 +15,7 @@ layout: default
       <div class="topic-cards application-cards">
         {%- assign applications = site.data.doc_sections | where: "type", "application" %}
         {%- for application in applications %}
-        {% include topic-card.html item=application show_description=true %}
+        {% include topic-card.html item=application icon=application.icon show_description=true %}
         {%- endfor %}
       </div>
     </section>
@@ -23,7 +23,7 @@ layout: default
       {%- assign overview_developer = site.data.doc_sections | where: "type", "developer" | first %}
       <h2 id="developer-title"><a href="{{ overview_developer.url | relative_url }}">{{ overview_developer.title | escape }}</a></h2>
       <div class="topic-cards developer-cards">
-        {%- include nav-pages.html app=overview_developer.id %}
+        {%- include nav-pages.html app=overview_developer.id landing_url=overview_developer.url %}
         {%- for item in nav_pages %}
         {% include topic-card.html item=item %}
         {%- endfor %}

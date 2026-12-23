@@ -2,7 +2,7 @@
   title: Inbox
   type: application
   url: /documentation/inbox/
-  icon: inbox
+  icon: layers
   description: Review incoming digital cases and scan files in one place.
 - id: enterprise
   title: Labtrac Enterprise
@@ -14,16 +14,15 @@
   title: Workbench
   type: application
   url: /documentation/workbench/
-  icon: flask
+  icon: layers
   description: View your assigned cases and track progress at the bench.
 - id: access
   title: Labtrac Access
   type: application
   url: /documentation/access/
-  icon: key
+  icon: layers
   description: Find Labtrac Access documentation and support.
 - id: developer
   title: Developer
   type: developer
   url: /documentation/developer/
-  icon: code

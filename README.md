@@ -35,9 +35,9 @@ Keep the ID stable when renaming a group's display title.
 When editing Markdown directly, set `nav_group` to an ID from
 [`_data/nav_groups.yml`](_data/nav_groups.yml).
 Use `nav_group: overview` on a shared guide to list it directly below Overview.
-Application and Developer guides with no `nav_group` appear at the bottom of
-their section's sidebar list and are omitted from landing-page cards and search.
-Shared guides need a group to appear in the sidebar.
+Application and Developer guides with no `nav_group` appear at the top of
+their sidebar section. Ungrouped shared guides appear directly below Overview,
+before guides in the overview group. Landing-page cards and search use grouped guides.
 Use a numeric `nav_order` to sort pages within a group or among ungrouped
 guides. Use gaps such as 10, 20, and 30 so you can insert pages between them later.
 
@@ -46,7 +46,6 @@ guides. Use gaps such as 10, 20, and 30 so you can insert pages between them lat
 title: Example Guide
 nav_group: using-labtrac
 nav_order: 30
-icon: rocket
 description: A short summary for the page metadata.
 nav_children:
   - title: First steps
@@ -55,7 +54,7 @@ nav_children:
 ```
 
 Jekyll supplies the page URL. Use `nav_title` if the menu label should differ
-from the page title. The icon name comes from [`_includes/icon.html`](_includes/icon.html).
+from the page title.
 Use `nav_children` for optional sidebar links to anchors in the same page.
 The sidebar, breadcrumbs, landing cards, previous/next links, and search all
 use this front matter. Previous/next navigation stays within the application,
