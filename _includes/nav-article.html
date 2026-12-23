@@ -9,17 +9,13 @@
       {%- if article_icon %}{% include icon.html name=article_icon %}{% endif %}
       <span>{{ article_title | escape }}</span>
     </a>
-    {%- if article.nav_children.size > 0 %}
+    {%- if article.layout == "article" %}
     <button class="nav-toggle" type="button" aria-expanded="{{ is_current_article }}" aria-controls="article-{{ include.control_id }}">
       {% include icon.html name="chevron-down" %}<span class="visually-hidden">Sections in {{ article_title | escape }}</span>
     </button>
     {%- endif %}
   </div>
-  {%- if article.nav_children.size > 0 %}
-  <ul class="nav-sub" id="article-{{ include.control_id }}"{% unless is_current_article %} hidden{% endunless %}>
-    {%- for child in article.nav_children %}
-    <li><a class="nav-sublink" href="{{ article.url | relative_url }}#{{ child.anchor | escape }}">{{ child.title | escape }}</a></li>
-    {%- endfor %}
-  </ul>
+  {%- if article.layout == "article" %}
+  <ul class="nav-sub" id="article-{{ include.control_id }}" data-auto-sections hidden></ul>
   {%- endif %}
 </li>

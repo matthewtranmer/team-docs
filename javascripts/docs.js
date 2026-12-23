@@ -85,11 +85,33 @@
   }
 
   $all('.nav-toggle').forEach(function (button) {
+    var list = document.getElementById(button.getAttribute('aria-controls'));
+    var guide = list && list.hasAttribute('data-auto-sections') &&
+      button.parentElement.querySelector('.nav-link');
+    if (guide && article && guide.getAttribute('aria-current') === 'page') {
+      fillSectionLinks(button, list, article, guide);
+    }
+
     button.addEventListener('click', function () {
       var expanded = button.getAttribute('aria-expanded') === 'true';
-      var list = document.getElementById(button.getAttribute('aria-controls'));
       button.setAttribute('aria-expanded', String(!expanded));
       if (list) list.hidden = expanded;
+      if (expanded || !guide || !list.hasAttribute('data-auto-sections') || list.hasAttribute('aria-busy')) return;
+
+      list.setAttribute('aria-busy', 'true');
+      fetch(guide.href).then(function (response) {
+        if (!response.ok) throw new Error('Guide unavailable');
+        return response.text();
+      }).then(function (html) {
+        var template = document.createElement('template');
+        template.innerHTML = html;
+        fillSectionLinks(button, list, template.content.querySelector('[data-doc]'), guide);
+      }).catch(function () {
+        button.setAttribute('aria-expanded', 'false');
+        list.hidden = true;
+      }).finally(function () {
+        list.removeAttribute('aria-busy');
+      });
     });
   });
 
@@ -100,6 +122,10 @@
   // that name so links match the ones used in the menu.
   function anchorFor(heading) {
     var previous = heading.previousElementSibling;
+    if (previous && previous.matches('a[name]')) {
+      var directName = previous.getAttribute('name');
+      if (directName && directName.charAt(0) !== '#') return directName;
+    }
     if (previous && previous.classList.contains('anchor-p')) {
       var anchors = previous.querySelectorAll('a[name]');
       var name = anchors.length ? anchors[anchors.length - 1].getAttribute('name') : '';
@@ -112,13 +138,41 @@
     return Number(heading.tagName.charAt(1));
   }
 
+  function articleHeadings(container) {
+    return $all('h1, h2, h3, h4', container).filter(function (heading) {
+      return heading.textContent.trim() && !heading.closest('[data-search-skip]');
+    });
+  }
+
+  function fillSectionLinks(button, list, container, guide) {
+    var headings = container ? articleHeadings(container) : [];
+    headings.forEach(function (heading) {
+      if (headingLevel(heading) !== 2) return;
+      var anchor = anchorFor(heading);
+      if (!anchor) return;
+      var item = document.createElement('li');
+      var link = document.createElement('a');
+      link.className = 'nav-sublink';
+      link.href = guide.getAttribute('href') + '#' + encodeURIComponent(anchor);
+      link.textContent = heading.textContent.trim();
+      item.appendChild(link);
+      list.appendChild(item);
+    });
+
+    list.removeAttribute('data-auto-sections');
+    if (!list.children.length) {
+      if (document.activeElement === button) guide.focus();
+      button.hidden = true;
+      button.setAttribute('aria-expanded', 'false');
+    }
+    list.hidden = !list.children.length || button.getAttribute('aria-expanded') !== 'true';
+  }
+
   var tocEntries = [];
   var sidebarEntries = [];
 
   if (article) {
-    var headings = $all('h1, h2, h3, h4', article).filter(function (h) {
-      return h.textContent.trim() && !h.closest('[data-search-skip]');
-    });
+    var headings = articleHeadings(article);
 
     headings.forEach(function (h) {
       h.setAttribute('data-anchor', anchorFor(h));

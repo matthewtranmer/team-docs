@@ -5,11 +5,6 @@ nav_group: getting-started
 nav_order: 10
 icon: home
 description: How to contact Labtrac Support and get Labtrac installed.
-nav_children:
-  - title: Contacting Support
-    anchor: labtracsupport
-  - title: Installing Labtrac
-    anchor: install
 ---
 <center> <h1>Labtrac Team Documentation</h1> </center>
 
