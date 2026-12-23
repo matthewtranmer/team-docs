@@ -1,10 +1,9 @@
 ---
 layout: article
 title: Payment Entry
-nav_group: general-admin-tasks
+description: Post, allocate, and reverse payments and credit notes.
+nav_group: billing
 nav_order: 20
-description: Enter and reverse payments and credit notes.
-
 ---
 # Payment Entry
 
@@ -78,7 +77,7 @@ To reverse a payment:
 
 ---
 
-![Reverse a Payment]({{ '/images/pe_5.PNG' | relative_url }} "Reverse Payment"){: .center-block.img-responsive}
+![Reverse a Payment](https://labtracdownloads.blob.core.windows.net/media/documentation%20videos/documentation%20images/pe_5.PNG "Reverse Payment"){: .center-block.img-responsive}
 
 ---
 

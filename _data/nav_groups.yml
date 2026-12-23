@@ -3,4 +3,7 @@
   title: Configuration
 - id: general-admin-tasks
   title: General admin tasks
-
+- id: billing
+  title: Billing
+- id: support-resources
+  title: Support and resources

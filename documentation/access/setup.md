@@ -1,10 +1,9 @@
 ---
 layout: article
 title: Getting Started
-nav_title: Setup
+description: Set up price lists, dentists, products, and materials, then enter and complete your first job.
 nav_group: configuration
-nav_order: 10
-description: Add dentists, products, materials and jobs.
+nav_order: 20
 ---
 <a class="offset" name="gettingstarted"></a>
 # Getting Started
@@ -19,12 +18,11 @@ Open Labtrac.
 
 The Username and Password will both be 'sys' by default. 
 
-If you wish to add personlised users go to <a href="system-settings.html#usermanager">User Manager</a>
+If you wish to add personlised users go to <a href="system-settings#usermanager">User Manager</a>
 
 ---
 
 ![Sign In](https://labtracdownloads.blob.core.windows.net/media/documentation%20videos/documentation%20images/signin.PNG "Sign In"){: .center-block.img-responsive}
-
 ---
 
 <a class="offset" name="yourdata"></a>
@@ -105,7 +103,7 @@ When setting up product codes in Labtrac there are a few things to bear in mind;
 
 To add a new Dentist, click **Dentist** in the contents bar then **Add F2** at the top of the Labtrac screen. 
 
-In the new window enter a **Dentist Code** and **Dentist Name**. To see our recommended coding system please see [Product Codes](#productcodes).
+In the new window enter a **Dentist Code** and **Dentist Name**. To see our recommended coding system please see [Product Codes](#ProductCodes).
 
 - - -
 
@@ -133,7 +131,7 @@ The first check box is **Invoiced** if the dentist is selected as the principal 
 If invoiced is NOT selected - The principal handles the associates invoices. The principal handles and pays the associate’s invoices.
 {: .alert.alert-info}
 
-The next thing to look at is <a href="#pricelists">Price Lists</a> and <a href="#financial">Volume Discount</a> make sure the dentist is selected on the correct list or discount.
+The next thing to look at is <a href="setup#pricelists">Price Lists</a> and <a href="setup#volumediscount">Volume Discount</a> make sure the dentist is selected on the correct list or discount.
 
 ---
 
@@ -150,7 +148,7 @@ Here you can enter any preferences a dentist may have. This will show on the job
 
 If you have set up any analysis fields they will also appear in this tab. 
 
-Analysis codes can be used for anything you like and are set up by yourself in <a href="system-settings.html#dentist">System Settings</a>.
+Analysis codes can be used for anything you like and are set up by yourself in <a href="system-settings#dentist">System Settings</a>.
 
 If you are a MyDentist lab analysis fields 4 + 5 will be used for the Practice Number and Dentist GDC number. This is where our corporate invoicing module will pull all the relevant information from.
 
@@ -204,7 +202,7 @@ The Dentist is ready to be entered by clicking OK.
 
 To add a new Product click **Products** in the contents bar then **Add F2** at the top of the Labtrac screen.
 
-In the new window enter a Product Code and Description. To see our recommended coding system see <a href="#productcodes">Product Codes</a>.
+In the new window enter a Product Code and Description. To see our recommended coding system see <a href="setup#productcodes">Product Codes</a>.
 
 ---
 
@@ -262,7 +260,7 @@ If you wish to charge tax on a material enter the amount *(in %)* that you wish 
 
 Go to **Materials** in the Contents bar then, **'Add F2'** at the top of the Labtrac screen.
 
-This will open a new window where you can enter a **Material Code** and **Description**. To see our recommended coding system please see <a href="#productcodes">Product Codes</a>.
+This will open a new window where you can enter a **Material Code** and **Description**. To see our recommended coding system please see <a href="setup#productcodes">Product Codes</a>.
 
 Click **Add** this will open the Material details page.
 
@@ -276,7 +274,7 @@ Enter the price for the product in every Pricelist that you use.
 
 If you charge tax on the material, you can add that (in %) in the **Tax Rate** Box.
 
-You can also add a **Standard** (which is set up in the <a href="#addingproducts">Adding Products</a> section) if applicable.
+You can also add a **Standard** (which is set up in the <a href="setup#addingproducts">Adding Products</a> section) if applicable.
 
 You also have the option of adding a nominal code (for use with external accounting systems) a **Lead Time** and **U.O.M** (unit of measure). These are all for your reference only.
 
@@ -376,7 +374,7 @@ Now the job is ready to launch do this by clicking **Launch F11**.
 
 *  Click **Task F10**.
 
-* This is where you can change the status of a job in Labtrac to a few different things. Such as the work being **'Out on Approval'** (see <a href="#stagework">Stage Work</a>), **Surgeon Return** (see <a href="#stagework">Stage Work</a>), **Hold Job**, **Sub Contract** (see <a href="#subcontracting">Sub Contracting</a>) a job and **Complete Job**.
+* This is where you can change the status of a job in Labtrac to a few different things. Such as the work being **'Out on Approval'** (see <a href="setup#stagework">Stage Work</a>), **Surgeon Return** (see <a href="setup#stagework">Stage Work</a>), **Hold Job**, **Sub Contract** (see <a href="setup#subcontracting">Sub Contracting</a>) a job and **Complete Job**.
 
 * If any detail on the job need ammending before completion select **Hold Job** and make any changes that are needed. Then Launch Job again.
 

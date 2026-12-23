@@ -1,10 +1,9 @@
 ---
 layout: article
 title: Invoicing and Statements
-nav_group: general-admin-tasks
+description: Manage invoices, statements, and account activity, run month-end invoicing, and export invoices to Sage.
+nav_group: billing
 nav_order: 10
-description: Work with invoices, statements, and end-of-month tasks.
-
 ---
 <a class="offset" name="invoicingandstatements"></a>
 # Invoicing and Statements
@@ -44,8 +43,7 @@ To produce your statements please follow these steps:
 
 >**Remember**
 >
-> If you used consolidated invoicing **Grouped** will just show the monthly value for each consolidated invoice. **Itemised** will show a line for each job.
-{: .alert.alert-info}
+> If you used consolidated invoicing **Grouped** will just show the monthly value for each consolidated invoice. **Itemised** will show a line for each job.{: .alert.alert-info}
 
 * Apply a **Dentist Filter** *if required*
 
@@ -55,7 +53,7 @@ To produce your statements please follow these steps:
 
 >**Remember**
 >
->To email statements please see <a href="#crm">CRM Studio</a>
+>To email statements please see <a href="invoicing-statements#crm">CRM Studio</a>
 {: .alert.alert-info}
 
 - - -
@@ -114,13 +112,13 @@ To run your end of month tasks for consolidated invoices please follow these ste
 
 * Make sure the correct month is selected in the dropdown menu
 
-* Click **Data Integrity Check** *(this will make sure there have been no errors during the month)*. This will produce 3 reports all of which should be blank. If they are not blank please contact <a href="{{ '/documentation/getting-started/#labtracsupport' | relative_url }}">Labtrac Support</a>
+* Click **Data Integrity Check** *(this will make sure there have been no errors during the month)*. This will produce 3 reports all of which should be blank. If they are not blank please contact <a href="welcome#labtracsupport">Labtrac Support</a>
 
 * Click **Prepare**. This will start consolidating all of your invoices for the month. *If you have a lot of invoices for the month this process may take a few minutes.*
 
 *  To print Invoice click **Select All** then **Preview**. You can then print invoices from here.
 
-* To email invoice please see <a href="#crm">CRM Studio</a>
+* To email invoice please see <a href="invoicing-statements#crm">CRM Studio</a>
 
 * Please follow these links for **Statements**, **Invoice Export**, **Payment Entry**
 
@@ -132,7 +130,7 @@ To run your end of month tasks for consolidated invoices please follow these ste
 
 **CRM Studio**  is for email and MyDentist invoicing. 
 
-+ To set up your Dentists for email see <a href="setup.html#email">Adding Email on a Dentist</a>
++ To set up your Dentists for email see <a href="setup#email">Adding Email on a Dentist</a>
 
 To Email Invoices, Statments, Patient Statments or Delivery Notes:
 
@@ -157,14 +155,14 @@ To Email Invoices, Statments, Patient Statments or Delivery Notes:
 
 + This will produce a report which should say *X invoices sent succesfully*.
 
-+ If you have any issues when sending emails please contact <a href="{{ '/documentation/getting-started/#labtracsupport' | relative_url }}">Labtrac Support</a>.
++ If you have any issues when sending emails please contact <a href="welcome#labtracsupport">Labtrac Support</a>.
 
 <a class="offset" name="mydentist"></a>
 ### MyDentist Invoicing
 
 MyDentist require their invoices to be sent in a certain (CSV) format. Labtrac has made this easy by introducing a **Corporate Invoicing Module**
 
-Make sure you **Dentists** are set up for MyDentist Invocing. See <a href="setup.html#addingdentists">Adding a Dentist</a>
+Make sure you **Dentists** are set up for MyDentist Invocing. See <a href="setup#addingdentists">Adding a Dentist</a>
 
 To set this up you must first map your products to the product descriptions provided by MyDentist.
 

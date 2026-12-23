@@ -1,12 +1,12 @@
 ---
 layout: article
 title: Reports
+description: Find accounting, management, operational, sales, and other reports in the Reports Package.
 nav_group: general-admin-tasks
-nav_order: 30
-description: Find the right report in the Reports Package.
+nav_order: 20
 ---
 
-## Reports
+# Reports
 
 ---
 
@@ -16,7 +16,7 @@ The reports are broken down into 6 sections.
 
 ---
 
-### Accounting
+## Accounting
 
 ---
 
@@ -38,7 +38,7 @@ The reports are broken down into 6 sections.
     
 ---
 
-### Custom
+## Custom
 
 - - -
 
@@ -54,7 +54,7 @@ By default there will be 2 reports in the custom folder.
 
 ---
 
-### General
+## General
 
 ---
 
@@ -62,7 +62,7 @@ General reports are available to any user with any security level. You are able 
 
 ---
     
-### Management
+## Management
 
 ---
 
@@ -102,7 +102,7 @@ General reports are available to any user with any security level. You are able 
 
 ---
 
-### Operational    
+## Operational    
 
 ---
 
@@ -118,7 +118,7 @@ General reports are available to any user with any security level. You are able 
 
 ---
 
-### Sales   
+## Sales   
 
 ---
 

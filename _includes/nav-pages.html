@@ -11,7 +11,8 @@
 {%- endif -%}
 {%- assign nav_pages = "" | split: "" -%}
 {%- if include.landing_url -%}
-  {%- assign section_guides = nav_candidates | where_exp: "entry", "entry.url != include.landing_url" -%}
+  {%- assign nav_candidates = nav_candidates | where_exp: "entry", "entry.url != include.landing_url" -%}
+  {%- assign section_guides = nav_candidates -%}
   {%- if include.app == "shared" -%}
     {%- assign section_guides = section_guides | where: "layout", "article" -%}
   {%- endif -%}

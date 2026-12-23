@@ -9,8 +9,11 @@ sitemap: false
 {%- include nav-pages.html -%}
 {%- assign search_pages = nav_pages -%}
 {%- for search_area in site.data.doc_sections -%}
-  {%- assign landing_page = site.pages | where: "url", search_area.url -%}
-  {%- assign search_pages = search_pages | concat: landing_page -%}
+  {%- assign indexed_landing_page = search_pages | where: "url", search_area.url -%}
+  {%- if indexed_landing_page.size == 0 -%}
+    {%- assign landing_page = site.pages | where: "url", search_area.url -%}
+    {%- assign search_pages = search_pages | concat: landing_page -%}
+  {%- endif -%}
 {%- endfor -%}
 [
 {%- for item in search_pages %}

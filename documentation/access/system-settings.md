@@ -1,9 +1,9 @@
 ---
 layout: article
 title: System Settings
+description: Configure lab details, invoicing, printing, user permissions, and the diary.
 nav_group: configuration
-nav_order: 20
-description: Configure defaults and settings for your lab.
+nav_order: 30
 ---
 <a class="offset" name="settings"></a>
 # Settings & More
@@ -19,13 +19,13 @@ System settings are used to customise the way Labtrac will work for you. This se
 
 In the new window there will be 7 tabs.
 
-+ [Lab Details](#labdetails)
-+ [System Options](#systemoptions)
-+ [Dentist](#dentist)
-+ [Financial](#financial)
-+ [Order Enclosures](#orderenclosures)
-+ [Footnotes](#footnotes)
-+ [Custom Reports](#customreports)
++ [Lab Details](#LabDetails)
++ [System Options](#SystemOptions)
++ [Dentist](#Dentist)
++ [Financial](#Financial)
++ [Order Enclosures](#OrderEnclosures)
++ [Footnotes](#Footnotes)
++ [Custom Reports](#CustomReports)
 
 - - -
 
@@ -57,7 +57,7 @@ The options are;
 
 - *Check if Patient is Already on the System* - If the patient name, that you are entering, is already on the system for the same Dentist **Labtrac** will prompt you to view the previous case before you **Launch** the job. 
 
-- *Price Final Stage Only* - If this is selected when entering <a href="setup.html#stagework">Stage Work</a> **Labtrac** will ignore the prices on all but the last stage. If you wouild like a total price for all stages then leave this unticked.
+- *Price Final Stage Only* - If this is selected when entering <a href="setup#stagework">Stage Work</a> **Labtrac** will ignore the prices on all but the last stage. If you wouild like a total price for all stages then leave this unticked.
 
 - *Job Ticket by Batch* - Stops the job ticket printing and disables the prompt - allowing you to print job tickets by batch whenever you choose.
 
@@ -80,7 +80,7 @@ The options are;
 
 - *Print Invoice on A5 Paper* - Using this you can to print on A5 paper rather than the default A4.
 
-- *Export to External Accounts* - Select here if you wish to export your invoices to an external accounts package. Sage, Xero and Quickbooks Online are currently supported, if you have another accounts system that you would like integrated please contact <a href="{{ '/documentation/getting-started/#labtracsupport' | relative_url }}">Labtrac Support</a>
+- *Export to External Accounts* - Select here if you wish to export your invoices to an external accounts package. Sage, Xero and Quickbooks Online are currently supported, if you have another accounts system that you would like integrated please contact <a href="welcome#labtracsupport">Labtrac Support</a>
 
 - - - 
 
@@ -93,7 +93,7 @@ The options are;
 
 - *Print Patient Statement* - If selected a **Patient Statement** will automatically print when a job is completed.
 
-- *On Approval Notes* - If selected an **On Approval Note** will automatically print when a job is sent out on approval. See <a href="setup.html#stagework">Stage Work</a>.
+- *On Approval Notes* - If selected an **On Approval Note** will automatically print when a job is sent out on approval. See <a href="setup#stagework">Stage Work</a>.
 
 If these are not selected you will receive a prompt on completion asking if you wish to print any of the above documents.
 
@@ -238,7 +238,7 @@ Enter any information that you would like to be included in the footnotes of a d
 
 ---
 
-Custom Reports gives you an alternative version of anyone of our reports. We recommend speaking to <a href="{{ '/documentation/getting-started/#labtracsupport' | relative_url }}">Labtrac Support</a> before using these.
+Custom Reports gives you an alternative version of anyone of our reports. We recommend speaking to <a href="welcome#labtracsupport">Labtrac Support</a> before using these.
 
 - - -
 

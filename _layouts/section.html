@@ -13,17 +13,23 @@ layout: default
   {%- endif %}
 
   {%- include nav-pages.html app=page.app %}
-  {%- for group in site.data.nav_groups %}
-  {%- assign group_pages = nav_pages | where: "nav_group", group.id %}
-  {%- if group_pages.size > 0 %}
-  <section class="portal-section" aria-labelledby="topics-{{ group.id }}">
-    <h2 id="topics-{{ group.id }}">{{ group.title | escape }}</h2>
-    <div class="topic-cards guide-cards">
-      {%- for item in group_pages %}
-      {% include topic-card.html item=item show_description=true %}
-      {%- endfor %}
-    </div>
+  {%- assign guide_pages = nav_pages | where_exp: "entry", "entry.url != page.url" %}
+  {%- if guide_pages.size > 0 %}
+  <section class="portal-section portal-guides" aria-labelledby="section-guides-title">
+    <h2 id="section-guides-title">Guides</h2>
+    {%- for group in site.data.nav_groups %}
+    {%- assign group_pages = guide_pages | where: "nav_group", group.id %}
+    {%- if group_pages.size > 0 %}
+    <section class="portal-section" aria-labelledby="topics-{{ group.id }}">
+      <h3 id="topics-{{ group.id }}">{{ group.title | escape }}</h3>
+      <div class="topic-cards guide-cards">
+        {%- for item in group_pages %}
+        {% include topic-card.html item=item show_description=true %}
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endif %}
+    {%- endfor %}
   </section>
   {%- endif %}
-  {%- endfor %}
 </div>
