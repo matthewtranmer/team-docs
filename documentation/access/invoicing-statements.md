@@ -4,6 +4,21 @@ title: Invoicing and Statements
 nav_group: general-admin-tasks
 nav_order: 10
 description: Work with invoices, statements, and end-of-month tasks.
+nav_children:
+  - title: Invoice List
+    anchor: invoicelist
+  - title: Statement Manager
+    anchor: statementmanager
+  - title: Account Activity
+    anchor: accountactivity
+  - title: End of Month Guide
+    anchor: endofmonth
+  - title: CRM Studio and MyDentist Invoicing
+    anchor: crm
+  - title: Invoice Export
+    anchor: invoiceexport
+  - title: Backup Module
+    anchor: backup
 
 ---
 <a class="offset" name="invoicingandstatements"></a>
