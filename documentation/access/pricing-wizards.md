@@ -8,7 +8,7 @@ nav_order: 40
 
 <a class="offset" name="#10.1"></a>
 <a class="offset" name="ProductWiz"></a>
-# Product Pricing Wizard
+## Product Pricing Wizard
 
 ---
 
@@ -43,7 +43,7 @@ To change prices follow these steps;
 
 <a class="offset" name="#10.2"></a>
 <a class="offset" name="MaterialWiz"></a>
-# Material Pricing Wizard
+## Material Pricing Wizard
 
 ---
 

@@ -6,8 +6,6 @@ nav_group: configuration
 nav_order: 80
 ---
 
-# Delivery Methods
-
 - - -
 
 **Delivery Methods** also refered to as **Run** are how you send work out to your practices.

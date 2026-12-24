@@ -6,7 +6,6 @@ nav_group: billing
 nav_order: 10
 ---
 <a class="offset" name="invoicingandstatements"></a>
-# Invoicing and Statements
 
 - - -
 

@@ -8,7 +8,6 @@ nav_order: 50
 
 <a class="offset" name="#10.1"></a>
 <a name="ProductWiz"></a>
-# Product Pricing Wizard
 
 ---
 

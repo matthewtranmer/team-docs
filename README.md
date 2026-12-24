@@ -6,6 +6,8 @@ Test Run of Documentation Site
 The site is built by GitHub Pages (Jekyll) straight from this repository — there is nothing to install or build.
 
 - **Pages** live in `documentation/` as Markdown files.
+- **Page headings** come from the **Title** field in Pages CMS (`title` in Markdown front matter).
+  Start the body with your content and use `##` for section headings.
 - **Application guides** live in `documentation/inbox/`, `documentation/access/`,
   `documentation/enterprise/`, and `documentation/workbench/`. Each folder's
   `index.md` is its landing page.

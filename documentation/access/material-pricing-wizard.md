@@ -7,7 +7,6 @@ nav_order: 60
 ---
 <a class="offset" name="#10.2"></a>
 <a name="MaterialWiz"></a>
-# Material Pricing Wizard
 
 ---
 

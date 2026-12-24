@@ -6,8 +6,6 @@ nav_group: configuration
 nav_order: 70
 ---
 
-# User Manager
-
 ---
 
 The **User Manager** allows you to set up accounts for different members of staff with different levels of security. Allowing them to see as much or as little information as you like.

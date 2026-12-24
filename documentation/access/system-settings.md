@@ -6,7 +6,6 @@ nav_group: configuration
 nav_order: 30
 ---
 <a class="offset" name="settings"></a>
-# Settings & More
 
 ---
 

@@ -5,7 +5,6 @@ description: Find answers to common questions about jobs, invoices, payments, us
 nav_group: support-resources
 nav_order: 10
 ---
-## Frequently Asked Questions
 
 - - -
 
@@ -28,7 +27,7 @@ or
 
 - - -
 
-#### How do I change the quantity on a Product or Material in a job?
+## How do I change the quantity on a Product or Material in a job?
 
 To change the quantity on either a Product or Material within a job simply select the Product/Material line and type the quantity that you require.
 
@@ -38,7 +37,7 @@ To change the quantity on either a Product or Material within a job simply selec
 {: .alert.alert-info}
 - - -
 
-#### How do i add a Discount?
+## How do i add a Discount?
 
 There are 3 types of **Discount** you use in Labtrac.
 
@@ -50,7 +49,7 @@ There are 3 types of **Discount** you use in Labtrac.
 
 - - - 
 
-#### How can i automatically print of a Job Ticket?
+## How can i automatically print of a Job Ticket?
 
 To print a job ticket with every entered job follow these steps:
 
@@ -66,7 +65,7 @@ Go to [System Settings](#systemsettings) for further details.
 
 - - - 
 
-#### How do i change an invoice once a job is complete?
+## How do i change an invoice once a job is complete?
 
 To change an Invoice you need to uncomplete the original job to do this follow these steps:
 
@@ -85,7 +84,7 @@ This will then have deleted the old inovice and re-produced a new one.
 
 - - - 
 
-#### How do i delete a Job?
+## How do i delete a Job?
 
 You can delete any job from the **Live Jobs** screen. Select the job you wish to delete and click **Delete** at the top of your screen.
 
@@ -96,7 +95,7 @@ You can delete any job from the **Live Jobs** screen. Select the job you wish to
 
 - - -
 
-#### How do i delete a Dentist?
+## How do i delete a Dentist?
 
 You can delete a dentist from the **Dentist** list. Select the dentist you wish to delete and click **Delete** at the top of your screen.
 
@@ -107,13 +106,13 @@ You can delete a dentist from the **Dentist** list. Select the dentist you wish 
 
 - - -
 
-#### How do i re-print a document?
+## How do i re-print a document?
 
 To re-print any document go to the relevant list (**Invoice**, **Deliveries** or **Patient Statements**) and open the document you wish to print. You can then either print the document by selecting the printer icon or export the document as a PDF by clicking the export icon.
 
 - - -
 
-#### How do i add footnotes to a document?
+## How do i add footnotes to a document?
 
 To add footnotes to any of your documents:
 
@@ -130,55 +129,55 @@ To add footnotes to any of your documents:
 
 - - -
 
-#### What do i do if Data Integrity Check shows jobs?
+## What do i do if Data Integrity Check shows jobs?
 
 I the **Data Integrity Check** is showing jobs while running your End of Month then please call [Labtrac Support](#supportfaq) who will help you with this.
 
 - - - 
 
-#### How do i export Invoices?
+## How do i export Invoices?
 
 To Export invoices please follow the steps [Here](#export).
 
 - - -
 
-#### How do i add a Payment or Credit Note?
+## How do i add a Payment or Credit Note?
 
 To add a **Payment** or **Credit Notes** please follow the steps here [Payment Entry](#paymententry).
 
 - - - 
 
-#### What do i do if i have Unallocated Money?
+## What do i do if i have Unallocated Money?
 
 
 
 - - -
 
-#### How do i Reverse a Payment or Credit Note?
+## How do i Reverse a Payment or Credit Note?
 
 To reverse a **Payment** or **Credit Note** please follow the steps here [Reverse a Payment](#reversepayment).
 
 - - -
 
-#### How do i make my data Sync to Labtrac Online?
+## How do i make my data Sync to Labtrac Online?
 
 
 
 - - -
 
-#### How do i add a new Labtrac user?
+## How do i add a new Labtrac user?
 
 To add a new user log in for Labtrac please follow the steps here [User Manager](#usermanager)
 
 - - -
 
-#### How do i add a new Labtrac Online user?
+## How do i add a new Labtrac Online user?
 
 To add a new user log in for Labtrac Online please follow the steps here [Labtrac Online](#online)
 
 - - - 
 
-#### Error Message: Cannot Find DB (MS JET OLE)?
+## Error Message: Cannot Find DB (MS JET OLE)?
 
 This error message could indicate an issue within your database. Please contact [**Labtrac Support**](#supportfaq) who will help you with this issue.
 

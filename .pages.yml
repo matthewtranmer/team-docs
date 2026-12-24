@@ -11,6 +11,7 @@ content:
     label: Documentation
     type: collection
     path: documentation
+    filename: '{primary}.md'
     view:
       layout: tree
     fields:

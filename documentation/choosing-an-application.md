@@ -3,8 +3,6 @@ title: Our Applications
 description: Find the Labtrac application and guides for the work you do.
 ---
 
-# Choosing the right application
-
 Start with the application that matches the work you’re doing. Each application page links to its available guides.
 
 {% assign applications = site.data.doc_sections | where: "type", "application" %}

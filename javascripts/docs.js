@@ -181,12 +181,7 @@
 
     // Build the table of contents from the two most important heading levels,
     // leaving out the page title.
-    var candidates = headings.slice();
-    if (candidates.length && !candidates.slice(1).some(function (h) {
-      return headingLevel(h) <= headingLevel(candidates[0]);
-    })) {
-      candidates.shift();
-    }
+    var candidates = headings.filter(function (h) { return headingLevel(h) > 1; });
     var levels = candidates.map(headingLevel)
       .filter(function (level, i, all) { return all.indexOf(level) === i; })
       .sort();

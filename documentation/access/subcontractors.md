@@ -6,8 +6,6 @@ nav_group: general-admin-tasks
 nav_order: 40
 ---
 
-# Sub-Contracters
-
 To add new Sub-Contracters follow these steps:
 
 * Open **Sub-Contracters** from the content bar.

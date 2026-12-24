@@ -5,7 +5,6 @@ description: Post, allocate, and reverse payments and credit notes.
 nav_group: billing
 nav_order: 20
 ---
-# Payment Entry
 
 ---
 
@@ -47,7 +46,7 @@ Then go through and tick every invoice in the list which the payment covers. If 
 ---
 
 <a class="offset" name="reversepayment"></a>
-# Reversing a Payment
+## Reversing a Payment
 
 To reverse a payment:
 

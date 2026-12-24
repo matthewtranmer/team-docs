@@ -5,10 +5,6 @@ description: Use Financial Manager to amend completed jobs and their invoice det
 nav_group: billing
 nav_order: 70
 ---
-# Financial Manager 
-
-
-
 
 Financial Manager is a program that runs alongside Labtrac and allows you to ammend completed jobs Labtrac does not.
 

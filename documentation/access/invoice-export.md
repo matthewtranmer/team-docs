@@ -5,7 +5,6 @@ description: Export dentist accounts and invoices from Labtrac for import into S
 nav_group: billing
 nav_order: 60
 ---
-# Invoice Export
 
 To export your invoices please follow these steps;
 

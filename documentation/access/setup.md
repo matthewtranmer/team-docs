@@ -6,7 +6,6 @@ nav_group: configuration
 nav_order: 20
 ---
 <a class="offset" name="gettingstarted"></a>
-# Getting Started
 
 - - -
 <a class="offset" name="access"></a>

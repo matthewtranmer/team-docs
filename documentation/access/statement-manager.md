@@ -5,7 +5,6 @@ description: Generate grouped or itemised statements and filter them by date or 
 nav_group: billing
 nav_order: 40
 ---
-# Statement Manager
 
 To produce your statements please follow these steps:
 

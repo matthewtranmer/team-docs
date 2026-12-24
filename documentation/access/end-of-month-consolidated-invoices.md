@@ -6,8 +6,6 @@ nav_group: billing
 nav_order: 50
 ---
 
-# End of Month (Consolidated Invoices)
-
 To run your end of month tasks for consolidated invoices please follow these steps.
 
 >**Note**

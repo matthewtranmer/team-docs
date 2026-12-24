@@ -11,6 +11,9 @@ layout: default
     </details>
 
     <article class="doc" data-doc>
+      {% assign title_slug = page.title | slugify %}
+      {% capture title_anchor %}id="{{ title_slug }}"{% endcapture %}
+      <h1{% unless content contains title_anchor %} {{ title_anchor }}{% endunless %}>{{ page.title | escape }}</h1>
       {%- comment -%}
         The pages use standalone <a name="..."> lines as link targets. Tag the
         paragraphs that only hold those anchors so they don't add blank space.

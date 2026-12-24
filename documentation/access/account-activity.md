@@ -6,8 +6,6 @@ nav_group: billing
 nav_order: 30
 ---
 
-# Account Activity
-
 **Account Activity** allows you to see a complete overview of any of your Dentists Accounts.
 
 To access **Account Activity** follow these steps:

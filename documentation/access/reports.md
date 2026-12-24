@@ -6,8 +6,6 @@ nav_group: general-admin-tasks
 nav_order: 20
 ---
 
-# Reports
-
 ---
 
 Double click on *Reports* in the contents bar of Labtrac and you will see the Reports Package.

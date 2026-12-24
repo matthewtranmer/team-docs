@@ -6,11 +6,9 @@ nav_group: general-admin-tasks
 nav_order: 10
 ---
 
-## Labtrac Online
-
 - - - 
 
-### Log In
+## Log In
 
 ---
 
@@ -23,7 +21,7 @@ Log into Labtrac Online using your registered eamil and temporary password suppl
 
 ---
 
-#### Change Password
+### Change Password
 
 To Change password click on the name in the top right
 
@@ -33,7 +31,7 @@ Enter your current password and the new password you wish to change to.
 
 ---
 
-#### Adding Users
+### Adding Users
 
 Now you are set up with your account you can add additional users by following these steps.
 
@@ -59,7 +57,7 @@ Then select the type of user they will be.
 
 ---
 
-### Dashboard
+## Dashboard
 
 
 
@@ -77,7 +75,7 @@ The dashboard in Labtrac online displays a number of visual reports including;
 
 - - -
 
-### Cases
+## Cases
 
 - - -
 
@@ -89,7 +87,7 @@ You are also able to upload any files to the online job by using **Files** and s
 
 - - -
 
-### Dentists
+## Dentists
 
 - - -
 
@@ -97,7 +95,7 @@ If you select a **Dentist** from the list you will see all of their information 
 
 - - -
 
-### Practices
+## Practices
 
 - - -
 
@@ -105,7 +103,7 @@ If you select a **Dentist** from the list you will see all of their information 
 
 - - -
 
-### Inventory
+## Inventory
 
 - - -
 
@@ -113,7 +111,7 @@ This gives you a list of **Products** and **Materials**
 
 - - -
 
-### Settings
+## Settings
 
 - - -
 

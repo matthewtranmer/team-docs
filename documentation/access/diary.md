@@ -6,8 +6,6 @@ nav_group: general-admin-tasks
 nav_order: 30
 ---
 
-# Diary
-
 - - -
 
 The **Diary** in Labtrac is way for you to add Staff holidays, Lab closures and Bank holidays. When entering a job in Labtrac it will then take the dates you are closed into account.

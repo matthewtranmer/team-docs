@@ -6,8 +6,6 @@ nav_group: support-resources
 nav_order: 20
 ---
 
-# Videos
-
 - - - 
 
 ### Adding Dentists
