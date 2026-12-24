@@ -22,16 +22,6 @@ We have broken down the new features here.
 
 - - - 
 
-### Online
-
-- - -
-
-Labtrac Online allows you to work on the go. You are able to view jobs, check whats due into the lab or late work as well as upload images and notes.
-
-For more please see <a href="online">Online</a>.
-
-- - -
-
 ### Payment Entry
 
 - - -

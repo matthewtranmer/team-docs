@@ -1,7 +1,7 @@
 ---
 layout: section
-title: Labtrac Team Documentation
-description: Documentation for labtrac teams
+title: Labtrac Access Documentation
+description: Documentation for labtrac access
 nav_group: configuration
 nav_order: 10
 ---
@@ -33,22 +33,9 @@ You can also use;
 
 When we need to Install Labtrac, carry out any training or resolve any issues we use TeamViewer. TeamViewer is a piece of software that allows us to access your system remotely, with your permission.
 
-To install TeamViewer please follow these steps.
+To install **TeamViewer Host** on each PC:
 
-* Go to labtrac.com
-
-* Click support in the upper right corner.
-
-* Under support click ***Labtrac Remote Support Client***. This will start a download of the software. 
-
-* Open the Teamviewer installer.
-
-* Follow the instructions and go through the installer.
-
-* When the installer asks for a PC name please enter your lab name to allow us to find you in our list of PC's.
-
-* Enter a password. Please don't make this a personal password as you will need to tell the members of the Labtrac Support team.
-
-* This Process will take 4 or 5 minutes for each PC.
-
-Once TeamViewer is installed. The support team can then access your PC and set you up with Labtrac and any additional modules that you require.
+1. Open the [TeamViewer downloads page for Windows](https://www.teamviewer.com/en/download/windows/).
+2. Scroll to **TeamViewer Host** and click **Download** in that section. Skip **TeamViewer QuickSupport**.
+3. Open the downloaded TeamViewer Host installer and follow the on-screen instructions to complete the installation.
+4. Open **TeamViewer Host** and contact Labtrac Support to arrange remote access.
